@@ -1,8 +1,8 @@
-# Agent Project Playbook Library
+# Agent Projects & Skills Library
 
 **English** | [简体中文](README.zh-CN.md)
 
-A curated archive of 18 hands-on Agent projects. Each project has a detailed reading note covering its positioning, the problem it solves, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
+A curated archive of **18 hands-on Agent project playbooks**, **42 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 89 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
 
 ## Contents
 
@@ -95,3 +95,17 @@ In other words, mastering **a single template of LangGraph + RAG + FastAPI + Vue
 ## Original Materials
 
 The `originals/` directory contains all 18 original PDFs, plus a chart of AI job market trends and hot directions. The Markdown in this project consists of reading notes for quick reference and selection; for specific implementation details, please refer to the originals.
+
+## Reusable Skills Library (`skills/`)
+
+Contains **42** general-purpose and domain skill directories consolidated for cross-project reuse (spanning software engineering workflows, TDD/debugging/code review, frontend & design systems, MCP & web scraping, document/media tooling, and domain assistants). Each skill directory provides a `SKILL.md` entry point along with any supporting scripts or references.
+
+## Open-Source Agent Project Catalog (`catalog/`)
+
+A structured index and reference archive for **89** open-source Agent projects, tools, and resource repositories (kept separate from the 18 `projects/` playbooks above):
+
+- [`catalog/manifest.json`](catalog/manifest.json) — Machine-readable catalog indexing **89** open-source projects (upstream URLs, types, categories, and storage modes)
+- [`catalog/PROJECTS.md`](catalog/PROJECTS.md) & [`catalog/CATEGORIES.md`](catalog/CATEGORIES.md) — Master project table and category classification guide
+- [`catalog/projects/`](catalog/projects/) — **74** individual project quick-reference directories (`README.md` per project)
+- [`catalog/categories/`](catalog/categories/) — **4** category index files (`ai.md`, `browsers.md`, `life-tech.md`, `resources.md`)
+- [`catalog/docs/`](catalog/docs/) — **21** deep-dive reading notes and technical reference documents

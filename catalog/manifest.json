@@ -1532,6 +1532,19 @@
             "cat": "AI",
             "local": "已就位",
             "storage": "resident"
+        },
+        {
+            "name": "dsh-rea-toggle",
+            "dir": "dsh-rea-toggle",
+            "upstream": "phoushen/dsh-rea-toggle",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "DeepSeek Harness 图形化 REA ON/OFF 开关插件，不用逆向时一键关闭 rea-mcp 省下 9 万 token/轮工具面开销",
+            "run": "在 DSH 插件里安装 D:\\github专用仓库\\dsh-rea-toggle 并配合 setup-rea-tools.ps1 -WithToggle",
+            "cat": "AI",
+            "local": "已就位",
+            "storage": "resident"
         }
     ]
 }

@@ -1506,6 +1506,32 @@
             "cat": "资源",
             "local": "按需拉取",
             "storage": "on-demand"
+        },
+        {
+            "name": "rea",
+            "dir": "rea",
+            "upstream": "morluto/rea",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "REA（Reverse Engineer Anything）：跨平台逆向工程 MCP 服务与技能（支持二进制/JS/.NET/APK/浏览器分析，255 个工具，MIT）",
+            "run": "npx -y rea-agents 或通过 dsh-rea / Antigravity MCP 接入",
+            "cat": "工具",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "dsh-rea",
+            "dir": "dsh-rea",
+            "upstream": "Fanqi89/dsh-rea",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "REA 逆向工程 → DeepSeek Harness (DSH) 官方审核 MCP 桥接插件（含 Windows 一键配置脚本 setup-rea-tools.ps1）",
+            "run": "克隆至本地后按 README 安装到 DSH 并运行 scripts/setup-rea-tools.ps1",
+            "cat": "AI",
+            "local": "已就位",
+            "storage": "resident"
         }
     ]
 }

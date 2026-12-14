@@ -1623,6 +1623,58 @@
             "cat": "AI",
             "local": "按需拉取",
             "storage": "on-demand"
+        },
+        {
+            "name": "VideoCaptioner",
+            "dir": "VideoCaptioner",
+            "upstream": "WEIFENG2333/VideoCaptioner",
+            "fork": null,
+            "commit": "",
+            "type": "python",
+            "desc": "卡卡字幕助手（GPL-3.0，16.8k★）：基于 LLM 的智能字幕全流程（自动识别、断句、错别字校正、多风格字幕压制），省掉 90% 手动打轴时间",
+            "run": "按需拉取或从 GitHub Releases 下载 Windows 桌面端直接批处理字幕",
+            "cat": "生活与科技",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "social-auto-upload",
+            "dir": "social-auto-upload",
+            "upstream": "dreammis/social-auto-upload",
+            "fork": null,
+            "commit": "",
+            "type": "python",
+            "desc": "国内多平台自媒体全自动定时发布引擎（MIT，17.5k★）：一条命令自动上传发布至抖音、小红书、视频号、B站、TikTok、YouTube，专为矩阵分发提效",
+            "run": "按需拉取后按 README 配置 Playwright 浏览器登录态即可定时分发",
+            "cat": "工具",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "edge-tts",
+            "dir": "edge-tts",
+            "upstream": "rany2/edge-tts",
+            "fork": null,
+            "commit": "",
+            "type": "python",
+            "desc": "免费神经网络语音合成与精准字幕生成器（LGPL-3.0，12.8k★）：免 API Key 生成自然中文旁白并同步输出毫秒级 .vtt/.srt 字幕时间轴",
+            "run": "已在本机 Python 环境安装：edge-tts --voice zh-CN-XiaoxiaoNeural --text ... --write-media out.mp3 --write-subtitles out.vtt",
+            "cat": "工具",
+            "local": "全局安装",
+            "storage": "on-demand"
+        },
+        {
+            "name": "remotion",
+            "dir": "remotion",
+            "upstream": "remotion-dev/remotion",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "代码驱动动效视频渲染引擎（Remotion License，个人及3人以下小团队免费，79.4k★）：用代码自动渲染会动的小机器人主持、打字机提示词动画与卡点字幕，免手动逐帧调剪辑",
+            "run": "按需使用 npx create-video@latest 或搭配 video-shotcraft 渲染动效片头与包装模板",
+            "cat": "生活与科技",
+            "local": "按需拉取",
+            "storage": "on-demand"
         }
     ]
 }

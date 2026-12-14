@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A curated archive of **18 hands-on Agent project playbooks**, **43 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 124 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
+A curated archive of **18 hands-on Agent project playbooks**, **43 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 128 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
 
 ## Contents
 

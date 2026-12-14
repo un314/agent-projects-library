@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generatedAt": "2026-12-13",
+    "generatedAt": "2026-12-14",
     "root": "D:\\github专用仓库\\plugins",
     "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
     "plugins": [
@@ -1545,6 +1545,84 @@
             "cat": "AI",
             "local": "已就位",
             "storage": "resident"
+        },
+        {
+            "name": "context-mode",
+            "dir": "context-mode",
+            "upstream": "mksglu/context-mode",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "本地 SQLite FTS5 + 沙箱上下文压缩插件（ELv2，Mert Koseoglu，39.6k★）：将冗长命令行/网页输出压掉最高 99%，零遥测本地索引，可赋能智能体公司与记忆系统省额度",
+            "run": "已全局安装 context-mode v2.2.20（Node 24.22）；可按需接入 Gemini CLI / MCP",
+            "cat": "AI",
+            "local": "全局安装",
+            "storage": "on-demand"
+        },
+        {
+            "name": "video-shotcraft",
+            "dir": "video-shotcraft",
+            "upstream": "Vincentwei1021/video-shotcraft",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "AI 视频制作与镜头配方技能包（Apache-2.0，27k★）：124 套镜头配方卡 + 150 动效预览 + 音乐卡点 + 剪映工程导出（自媒体剪映融合套件核心之一）",
+            "run": "按需使用 fetch-project.ps1 拉取，与 pyJianYingDraft / jianying-editor-skill 组合使用",
+            "cat": "生活与科技",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "pyJianYingDraft",
+            "dir": "pyJianYingDraft",
+            "upstream": "GuanYixuan/pyJianYingDraft",
+            "fork": null,
+            "commit": "",
+            "type": "python",
+            "desc": "Python 剪映专业版草稿底层生成与导出库（Apache-2.0，5.3k★）：后台直写多轨草稿文件，免鼠标点击操控剪映（自媒体剪映融合套件底层底座）",
+            "run": "pip install pyJianYingDraft，配合剪映专业版草稿目录自动成稿",
+            "cat": "生活与科技",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "jianying-editor-skill",
+            "dir": "jianying-editor-skill",
+            "upstream": "isYangs/jianying-editor-skill",
+            "fork": null,
+            "commit": "",
+            "type": "skill",
+            "desc": "剪映自然语言全自动剪辑编排技能（MIT）：从文案、配音、字幕、配乐、特效到导出的一体化 Agent 流程（自媒体剪映融合套件编排层）",
+            "run": "按需拉取并配合 pyJianYingDraft 接入自媒体剪辑流水线",
+            "cat": "生活与科技",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "univer",
+            "dir": "univer",
+            "upstream": "dream-num/univer",
+            "fork": null,
+            "commit": "",
+            "type": "node",
+            "desc": "开源全功能 Office 引擎（Apache-2.0，32.6k★）：表格/文档/PPT 渲染与公式引擎，减少对 WPS 强依赖，支持嵌入 AI 自动化办公工作流",
+            "run": "按需拉取或通过 npm 包集成至本地办公/报表工作流",
+            "cat": "工具",
+            "local": "按需拉取",
+            "storage": "on-demand"
+        },
+        {
+            "name": "FreeHand",
+            "dir": "FreeHand",
+            "upstream": "microsoft/FreeHand",
+            "fork": null,
+            "commit": "",
+            "type": "python",
+            "desc": "微软极简 Agent Harness 架构参考（MIT，11.5k★）：极简工具面 + 上下文/成本/耗时实时仪表盘，精华可用于优化智能体公司调度与成本监控",
+            "run": "按需拉取参考其上下文/成本/耗时仪表盘设计思路",
+            "cat": "AI",
+            "local": "按需拉取",
+            "storage": "on-demand"
         }
     ]
 }

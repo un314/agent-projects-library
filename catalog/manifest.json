@@ -1109,13 +1109,13 @@
             "dir": "sculta",
             "upstream": "wrong-nebula/sculta",
             "fork": null,
-            "commit": "",
+            "commit": "f50ff23",
             "type": "rust",
             "desc": "原 forma：纯 Rust 轻量 3D 建模引擎，支持 CLI 与 MCP Server",
-            "run": "按需使用 scripts/fetch-project.ps1 -Name sculta 拉取",
+            "run": "原生 v0.4.7（sculta.exe / sculta-mcp.exe）已装入 %LOCALAPPDATA%\\sculta\\bin 并入 PATH，已接入 Antigravity MCP 与 skills/sculta",
             "cat": "生活与科技",
-            "local": "按需拉取",
-            "storage": "on-demand"
+            "local": "已就位",
+            "storage": "resident"
         },
         {
             "name": "obsidian-skills",

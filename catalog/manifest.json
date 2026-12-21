@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T18:52:00+08:00",
+  "generatedAt": "2026-12-21T11:15:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -1883,6 +1883,74 @@
       "desc": "1.11MB 单文件 AI Agent 3D 建模与 CPU 路径追踪渲染引擎（MIT，1.86k★）：极简 .pipe DSL、封闭体/亏格与 almost-touch 缝隙自动预警（仅支持 Linux/WSL，本地已用原生 Sculta+Blender5.3 互补）",
       "run": "按需通过 WSL 运行，或借鉴其 eval --json 与 almost-touch 拓扑自检设计",
       "cat": "工具",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "video-recap",
+      "dir": "video-recap",
+      "upstream": "zenstory-ai/video-recap-skills",
+      "fork": null,
+      "commit": "",
+      "type": "skill",
+      "skillName": "video-recap",
+      "desc": "四层 AI 视频拉片解说、对白快剪与物理 QA 技能包（MIT，706★）：probe/frames/tighten/reframe/packaging/check 原子 CLI，原生导出可精修的剪映/CapCut 多轨草稿（含 AAC priming 延迟对齐修复），无需 GPU",
+      "run": "已装入 D:\\github专用仓库\\agent-projects-library\\skills\\video-recap 与 C:\\Users\\dizey\\.agents\\skills\\video-recap；可先跑 py scripts/probe.py --preflight",
+      "cat": "工具",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "video-reference",
+      "dir": "video-reference",
+      "upstream": "zenstory-ai/video-recap-skills",
+      "fork": null,
+      "commit": "",
+      "type": "skill",
+      "skillName": "video-reference",
+      "desc": "参考视频风格与节奏基线逆向提取技能（MIT，706★）：本地测量成片切点频率、构图、字幕与响度生成 reference_metrics.json，与 rea-video 互补供 video-recap 直接继承风格",
+      "run": "已装入 D:\\github专用仓库\\agent-projects-library\\skills\\video-reference 与 C:\\Users\\dizey\\.agents\\skills\\video-reference；运行 py scripts/analyze_reference.py --help",
+      "cat": "工具",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "blender-anything",
+      "dir": "blender-anything",
+      "upstream": "TiElixir/blender-anything",
+      "fork": null,
+      "commit": "",
+      "type": "skill",
+      "skillName": "blender-anything",
+      "desc": "手机实拍视频转 Blender 真实物理尺度 3D 场景重建技能（MIT，1.64k★）：仅需 numpy/scipy/pillow + ffmpeg + Blender 5.3，支持帧标记→光束法平差→误差 evidence 标注→材质光照匹配，与 Sculta 互补",
+      "run": "已装入 D:\\github专用仓库\\agent-projects-library\\skills\\blender-anything 与 C:\\Users\\dizey\\.agents\\skills\\blender-anything（需与 D:\\blender 联动）",
+      "cat": "工具",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "knolo-core",
+      "dir": "knolo-core",
+      "upstream": "HiveForensics-AI/knolo-core",
+      "fork": null,
+      "commit": "",
+      "type": "node",
+      "desc": "跨 Agent 便携可验证知识镜像与 KAR 最小证据检索框架（Apache-2.0，885★）：无向量库、SHA-256 Digest 固定知识包、本地 MCP 挂载与查询回执 Receipt，适合多智能体知识可信传递",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo HiveForensics-AI/knolo-core",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "agy-staff",
+      "dir": "agy-staff",
+      "upstream": "keli-wen/agy-staff",
+      "fork": null,
+      "commit": "",
+      "type": "node",
+      "desc": "Google Antigravity CLI (agy) 跨平台员工编排插件与基准测试集（MIT，984★）：支持在 DeepSeek Harness (dsh)/Claude Code/Codex 中挂载 agy 子代理面板与 lead/brain 模式，实证委派调研省 16%~39% 主脑成本",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo keli-wen/agy-staff",
+      "cat": "AI",
       "local": "按需拉取",
       "storage": "on-demand"
     }

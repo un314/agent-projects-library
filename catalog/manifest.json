@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T11:07:24+08:00",
+  "generatedAt": "2026-12-22T17:06:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -602,13 +602,13 @@
       "dir": "OpenMAIC",
       "upstream": "THU-MAIC/OpenMAIC",
       "fork": null,
-      "commit": "",
+      "commit": "41834f0",
       "type": "node",
-      "desc": "多智能体互动课堂，一键生成沉浸式学习体验",
-      "run": "pnpm install && pnpm dev（需模型 Key）",
+      "desc": "清华大学开源多智能体互动课堂（MIT，48.6k★，v1.7.0）：一键生成含课件/白板/交互控件/四阶段 PBL 编程沙箱的沉浸式课堂，Next.js 16 + React 19 + PostgreSQL 16",
+      "run": "cd D:\\github专用仓库\\plugins\\OpenMAIC && pnpm install && pnpm db:up && pnpm dev（或 docker compose up --build → http://localhost:3000；需模型 Key）",
       "cat": "AI",
-      "local": "仅登记",
-      "storage": "ondemand"
+      "local": "已就位",
+      "storage": "resident"
     },
     {
       "name": "elephant-goldfish",
@@ -2006,6 +2006,58 @@
       "cat": "工具",
       "local": "按需拉取",
       "storage": "on-demand"
+    },
+    {
+      "name": "NOCA",
+      "dir": "NOCA",
+      "upstream": "NVIDIA/NOCA",
+      "fork": null,
+      "commit": "72b4370",
+      "type": "go",
+      "desc": "英伟达开源模型中立沙箱电脑操作智能体（Apache-2.0，6.9k★）：Go CLI + Python Agent + OpenShell 运行时沙箱，支持跨桌面/浏览器/终端任务执行、权限审批与动作录屏审计",
+      "run": "源码位于 D:\\github专用仓库\\plugins\\NOCA；运行需配合 NVIDIA OpenShell 沙箱与隔离目标机（详见 hosted_docs/docs/quickstart/index.mdx 与 docs/cli/README.md）",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "dsh-openmaic",
+      "dir": "dsh-openmaic",
+      "upstream": "THU-MAIC/dsh-openmaic",
+      "fork": null,
+      "commit": "09c1693",
+      "type": "plugin",
+      "desc": "OpenMAIC 的 DeepSeek Harness 教学插件（MIT，168★）：注册 openmaic_generate/slide/widget/render 四工具及 openmaic-teach 苏格拉底教学技能，自带编译后 lib/ 免构建即装",
+      "run": "dsh plugin --profile web add git+https://github.com/THU-MAIC/dsh-openmaic.git（或指向本地目录；默认连 https://open.maic.chat，可配 baseUrl 指向本地 http://localhost:3000）",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "dsh_workflow",
+      "dir": "dsh_workflow",
+      "upstream": "omdsh-dev/dsh_workflow",
+      "fork": null,
+      "commit": "2c4d263",
+      "type": "plugin",
+      "desc": "DeepSeek Harness 可保存/可治理/可观察/可恢复工作流层（MIT，160★）：dsh.workflow v1 胶囊、能力 VM 沙箱、审批分级、缓存断点续跑与 KodaX 六大模式实现",
+      "run": "需 Node.js >=24.9 与兼容 DSH 版本（见 compatibility.json）；本地打包 pnpm pack 后执行 dsh plugin --profile web add ./dsh-external-workflow-0.1.6.tgz",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "awesome-deepseek-harness-plugins",
+      "dir": "awesome-deepseek-harness-plugins",
+      "upstream": "walkinglabs/awesome-deepseek-harness-plugins",
+      "fork": null,
+      "commit": "3c823dc",
+      "type": "docs",
+      "desc": "DeepSeek Harness (DSH) 生态插件与工具精选索引（CC0-1.0，64★）：经源码核验的 DSH 插件、设计工作流、开发入门教程与官方资源清单",
+      "run": "无需安装；直接查阅 D:\\github专用仓库\\plugins\\awesome-deepseek-harness-plugins\\README.zh.md",
+      "cat": "资源",
+      "local": "已就位",
+      "storage": "resident"
     }
   ]
 }

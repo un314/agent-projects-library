@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T11:15:00+08:00",
+  "generatedAt": "2026-12-22T11:07:24+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -1951,6 +1951,59 @@
       "desc": "Google Antigravity CLI (agy) 跨平台员工编排插件与基准测试集（MIT，984★）：支持在 DeepSeek Harness (dsh)/Claude Code/Codex 中挂载 agy 子代理面板与 lead/brain 模式，实证委派调研省 16%~39% 主脑成本",
       "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo keli-wen/agy-staff",
       "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "dir": "ffmpeg-skill",
+      "upstream": "kajisho5/ffmpeg-skill",
+      "fork": null,
+      "commit": "",
+      "type": "skill",
+      "skillName": "ffmpeg-skill",
+      "desc": "本地 FFmpeg 原子级音视频手术刀技能包（MIT，18.4k★）：41 个纯 Python 标准库 CLI 工具 + 机器可读契约 + --dry-run/--json，支持无损裁剪、消噪、防抖、曲线变速、多机位同步、脱敏打码与平台成片质检，与 video-recap 互补",
+      "run": "已装入 D:\\github专用仓库\\agent-projects-library\\skills\\ffmpeg-skill 与 C:\\Users\\dizey\\.agents\\skills\\ffmpeg-skill；先跑 py scripts/_contract.py doctor --json",
+      "cat": "工具",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "skillspector-static-guard",
+      "dir": "skillspector-static-guard",
+      "upstream": "NVIDIA/SkillSpector",
+      "fork": null,
+      "commit": "",
+      "type": "python",
+      "desc": "Agent Skill & MCP 零依赖静态安全预检器（Apache-2.0，30.3k★ 提纯版）：剥离重型 LangGraph/YARA 底座，提纯 P1 指令劫持、P2 隐藏注释注入与 Trojan Source 双向字符、P9 零宽/空白填充、凭证+Webhook 外泄及远程 exec 检测为单文件 skill_audit_lite.py",
+      "run": "py D:\\github专用仓库\\agent-projects-library\\catalog\\distilled\\skillspector-static-guard\\skill_audit_lite.py <skill_dir>（亦同步至 v0.3 工具目录）",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "headroom",
+      "dir": "headroom",
+      "upstream": "headroomlabs-ai/headroom",
+      "fork": null,
+      "commit": "",
+      "type": "python",
+      "desc": "AI Agent 工具输出/日志/JSON/RAG 上下文无损压缩层（Apache-2.0，82.4k★）：Rust 核心 + Python/MCP 接入，支持零网络离线压缩策略（JSON 省 60-95% Token），作为 context-mode 与本地预处理压缩升级参考",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo headroomlabs-ai/headroom",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "rust-blender-mcp",
+      "dir": "rust-blender-mcp",
+      "upstream": "EL4CTEO/rust-blender-mcp",
+      "fork": null,
+      "commit": "",
+      "type": "node",
+      "desc": "纯 Rust 实现的高速 Blender MCP 服务（Apache-2.0，1.68k★）：工具调用较传统 Python MCP 快 20 倍，与 Sculta 及 blender-anything 生态按需互补",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo EL4CTEO/rust-blender-mcp",
+      "cat": "工具",
       "local": "按需拉取",
       "storage": "on-demand"
     }

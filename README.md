@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A curated archive of **18 hands-on Agent project playbooks**, **54 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 165 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
+A curated archive of **18 hands-on Agent project playbooks**, **55 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 165 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
 
 ## Contents
 
@@ -98,7 +98,7 @@ The `originals/` directory contains all 18 original PDFs, plus a chart of AI job
 
 ## Reusable Skills Library (`skills/`)
 
-Contains **54** general-purpose and domain skill directories consolidated for cross-project reuse (spanning software engineering workflows, TDD/debugging/code review, frontend & design systems, MCP & web scraping, document/media tooling, and domain assistants). Each skill directory provides a `SKILL.md` entry point along with any supporting scripts or references.
+Contains **55** general-purpose and domain skill directories consolidated for cross-project reuse (spanning software engineering workflows, TDD/debugging/code review, frontend & design systems, MCP & web scraping, document/media tooling, and domain assistants). Each skill directory provides a `SKILL.md` entry point along with any supporting scripts or references.
 
 ## Open-Source Agent Project Catalog (`catalog/`)
 

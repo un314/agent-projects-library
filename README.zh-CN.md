@@ -2,7 +2,7 @@
 
 [English](README.md) | **简体中文**
 
-本库整合了 **18 个 Agent 实战项目精读笔记**、**43 个可复用技能目录（`skills/`）** 以及 **开源 Agent 项目索引目录（`catalog/`，共收录 157 个项目）**。18 个核心实战项目均配有一份精读笔记，覆盖定位、要解决的问题、技术栈、核心流程、可复用点与实现难度；`originals/` 目录保留全部原始 PDF 与一张行业趋势图。
+本库整合了 **18 个 Agent 实战项目精读笔记**、**52 个可复用技能目录（`skills/`）** 以及 **开源 Agent 项目索引目录（`catalog/`，共收录 164 个项目）**。18 个核心实战项目均配有一份精读笔记，覆盖定位、要解决的问题、技术栈、核心流程、可复用点与实现难度；`originals/` 目录保留全部原始 PDF 与一张行业趋势图。
 
 ## 目录
 
@@ -98,13 +98,13 @@
 
 ## 可复用技能库（`skills/`）
 
-汇总整理 **43** 个通用及垂直领域技能目录，支持跨项目直接复用（覆盖研发工作流、TDD/调试/代码审查、前端与设计系统、MCP 与网页抓取、文档及音视频工具、垂直领域助手等）。每个技能目录均包含 `SKILL.md` 入口说明及配套脚本或参考资料。
+汇总整理 **52** 个通用及垂直领域技能目录，支持跨项目直接复用（覆盖研发工作流、TDD/调试/代码审查、前端与设计系统、MCP 与网页抓取、文档及音视频工具、垂直领域助手等）。每个技能目录均包含 `SKILL.md` 入口说明及配套脚本或参考资料。
 
 ## 开源 Agent 项目索引库（`catalog/`）
 
-面向 **157** 个开源 Agent 项目、工具与资源仓库的结构化索引及参考笔记库（与上方 18 份 `projects/` 实战笔记隔离存放，互不冲突）：
+面向 **164** 个开源 Agent 项目、工具与资源仓库的结构化索引及参考笔记库（与上方 18 份 `projects/` 实战笔记隔离存放，互不冲突）：
 
-- [`catalog/manifest.json`](catalog/manifest.json) — 机器可读清单，共索引 **157** 个开源项目（含上游仓库地址、类型、分类与存放策略）
+- [`catalog/manifest.json`](catalog/manifest.json) — 机器可读清单，共索引 **164** 个开源项目（含上游仓库地址、类型、分类与存放策略）
 - [`catalog/PROJECTS.md`](catalog/PROJECTS.md) 与 [`catalog/CATEGORIES.md`](catalog/CATEGORIES.md) — 开源项目总表与 GitHub 分类方案
 - [`catalog/projects/`](catalog/projects/) — **103** 个项目独立参考目录（每项含 `README.md`）
 - [`catalog/categories/`](catalog/categories/) — **4** 份按领域划分的分类索引（`ai.md`、`browsers.md`、`life-tech.md`、`resources.md`）

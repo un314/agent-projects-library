@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A curated archive of **18 hands-on Agent project playbooks**, **43 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 157 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
+A curated archive of **18 hands-on Agent project playbooks**, **52 reusable skills (`skills/`)**, and an **open-source Agent project catalog (`catalog/`, 164 indexed projects)**. Each of the 18 core playbooks has a detailed reading note covering its positioning, problem solved, tech stack, core workflow, reusable parts, and implementation difficulty; the `originals/` directory keeps all original PDFs plus an industry trend chart.
 
 ## Contents
 
@@ -98,13 +98,13 @@ The `originals/` directory contains all 18 original PDFs, plus a chart of AI job
 
 ## Reusable Skills Library (`skills/`)
 
-Contains **43** general-purpose and domain skill directories consolidated for cross-project reuse (spanning software engineering workflows, TDD/debugging/code review, frontend & design systems, MCP & web scraping, document/media tooling, and domain assistants). Each skill directory provides a `SKILL.md` entry point along with any supporting scripts or references.
+Contains **52** general-purpose and domain skill directories consolidated for cross-project reuse (spanning software engineering workflows, TDD/debugging/code review, frontend & design systems, MCP & web scraping, document/media tooling, and domain assistants). Each skill directory provides a `SKILL.md` entry point along with any supporting scripts or references.
 
 ## Open-Source Agent Project Catalog (`catalog/`)
 
-A structured index and reference archive for **157** open-source Agent projects, tools, and resource repositories (kept separate from the 18 `projects/` playbooks above):
+A structured index and reference archive for **164** open-source Agent projects, tools, and resource repositories (kept separate from the 18 `projects/` playbooks above):
 
-- [`catalog/manifest.json`](catalog/manifest.json) — Machine-readable catalog indexing **157** open-source projects (upstream URLs, types, categories, and storage modes)
+- [`catalog/manifest.json`](catalog/manifest.json) — Machine-readable catalog indexing **164** open-source projects (upstream URLs, types, categories, and storage modes)
 - [`catalog/PROJECTS.md`](catalog/PROJECTS.md) & [`catalog/CATEGORIES.md`](catalog/CATEGORIES.md) — Master project table and category classification guide
 - [`catalog/projects/`](catalog/projects/) — **103** individual project quick-reference directories (`README.md` per project)
 - [`catalog/categories/`](catalog/categories/) — **4** category index files (`ai.md`, `browsers.md`, `life-tech.md`, `resources.md`)

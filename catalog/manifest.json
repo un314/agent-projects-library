@@ -2058,6 +2058,97 @@
       "cat": "资源",
       "local": "已就位",
       "storage": "resident"
+    },
+    {
+      "name": "memsentry",
+      "dir": null,
+      "upstream": "Pyhroff/memsentry",
+      "fork": null,
+      "commit": "e550f6f",
+      "type": "tool",
+      "desc": "AI 记忆文件与提示词注入静态扫描器（MIT）：Unicode Tag 解码、形近字/混写检测、Emoji ZWJ 豁免、Base64 回扫、跨行滑窗、致密超长行、伪造来源标签与目标劫持/情感依赖规则，已提纯融合至 skill_audit_lite.py",
+      "run": "已融合至 D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_audit_lite.py 与 catalog/distilled/skillspector-static-guard/skill_audit_lite.py（纯标准库，--selftest 13/13 通过）",
+      "cat": "AI",
+      "local": "已提纯",
+      "storage": "distilled"
+    },
+    {
+      "name": "gzh-article-pipeline",
+      "dir": null,
+      "upstream": "lukaizj/gzh-article-pipeline",
+      "fork": null,
+      "commit": "35d65be",
+      "type": "skill",
+      "desc": "公众号文章生产与分析双技能包（MIT）：已提纯安装 skills/gzh-article-pipeline 与 skills/wechat-content-analysis（并镜像至 ~/.agents/skills/），剔除附带第三方目录",
+      "run": "直接调用技能 skills/gzh-article-pipeline 与 skills/wechat-content-analysis（校验脚本 validate_article.py / check_rewrite_similarity.py / learn_theme.py 已验证）",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "paperdraw-qa",
+      "dir": null,
+      "upstream": "xzx34/PaperDraw",
+      "fork": null,
+      "commit": "a35dad3",
+      "type": "tool",
+      "desc": "学术论文图表印刷质量静态 QA 工具集（Apache-2.0）：已提纯 STANDARDS.md、无 matplotlib 依赖改造版 figcheck.py（默认 MIN_TYPE=7.0，支持 --min-type）、stray_numbers.py、sheet.py 与 printpage.py 至 catalog/distilled/paperdraw-qa（注：上游全仓编排仅限 WSL/Linux/macOS）",
+      "run": "py D:\\github专用仓库\\agent-projects-library\\catalog\\distilled\\paperdraw-qa\\figcheck.py <fig.pdf> --width 468；stray_numbers.py <fig.pdf> <data.csv>",
+      "cat": "AI",
+      "local": "已提纯",
+      "storage": "distilled"
+    },
+    {
+      "name": "last30days-skill",
+      "dir": null,
+      "upstream": "mvanhorn/last30days-skill",
+      "fork": null,
+      "commit": "d95277f",
+      "type": "skill",
+      "desc": "近 30 天跨平台社区情报检索与融合技能（MIT）：已提纯摘取核心打分与 Weighted RRF 融合模块（signals.py + fusion.py 及最小纯标准库依赖）至 catalog/distilled/last30days-fusion",
+      "run": "按需拉取全仓：fetch-project.ps1 -Name last30days-skill；算法模块可直接从 catalog/distilled/last30days-fusion 导入 signals、fusion",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "ontology-anything",
+      "dir": null,
+      "upstream": "gogoymh/ontology-anything",
+      "fork": null,
+      "commit": "83b1084",
+      "type": "tool",
+      "desc": "多模态文档转可验证本体图谱引擎（Apache-2.0，无状态 Rust CLI/HTTP/gRPC）：支持文本/PDF/Office/HWP/音视频抽取，提供 Windows 预编译包与本地 Ollama 模式",
+      "run": "按需拉取：fetch-project.ps1 -Name ontology-anything（或下载上游 Windows Release 预编译包并配置本地 Ollama）",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "pdd-kit",
+      "dir": null,
+      "upstream": "githubnext/pdd-kit",
+      "fork": null,
+      "commit": "23ae5e7",
+      "type": "skill",
+      "desc": "GitHub Next 形式化验证开发工具包与 Agent 技能（MIT）：面向编程智能体提供规约编写、形式化证明与验证交付能力",
+      "run": "按需拉取：fetch-project.ps1 -Name pdd-kit",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "P-Accept",
+      "dir": null,
+      "upstream": "mikutyan4/P-Accept",
+      "fork": null,
+      "commit": "c65d389",
+      "type": "skill",
+      "desc": "AI 顶会（ICLR/NeurIPS/ICML）论文接收率校准与盲审定位工具（MIT）：基于同侪盲审锚点排序，含本地 Web GUI 与 Codex/Claude/Gemini Skill",
+      "run": "按需拉取：fetch-project.ps1 -Name P-Accept",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
     }
   ]
 }

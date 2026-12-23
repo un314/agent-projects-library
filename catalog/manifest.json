@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T17:06:00+08:00",
+  "generatedAt": "2026-12-23T22:07:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2149,6 +2149,21 @@
       "cat": "AI",
       "local": "按需拉取",
       "storage": "on-demand"
+    },
+    {
+      "name": "modern-web-guidance",
+      "dir": "modern-web-guidance",
+      "upstream": "GoogleChrome/modern-web-guidance",
+      "fork": null,
+      "commit": "f86bda7",
+      "type": "skill",
+      "skillName": "modern-web-guidance",
+      "skillSource": "skills/modern-web-guidance, skills/chrome-extensions",
+      "desc": "Google Chrome 官方现代 Web 与 Chrome 扩展开发指南技能集（Apache-2.0，31448 Stars）：包含 modern-web-guidance 与 chrome-extensions 两个标准化技能，覆盖现代 Web 能力选型、Manifest V3 架构与 Chrome Web Store 上架规范",
+      "run": "已安装至 ~/.agents/skills/modern-web-guidance 与 chrome-extensions，全仓位于 D:\\github专用仓库\\plugins\\modern-web-guidance",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
     }
   ]
 }

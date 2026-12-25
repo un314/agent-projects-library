@@ -871,19 +871,6 @@
       "storage": "archived"
     },
     {
-      "name": "mediacrawler",
-      "dir": "MediaCrawler",
-      "upstream": "NanmiCoder/MediaCrawler",
-      "fork": null,
-      "commit": "",
-      "type": "python",
-      "desc": "多平台内容爬虫：小红书/抖音/快手/B站/微博/贴吧/知乎的笔记、视频与评论（与 douyin-downloader 互补，后者只做下载）",
-      "run": "pip install -r requirements.txt；先填 config 里的 cookie，再 python main.py",
-      "cat": "生活与科技",
-      "local": "仅登记",
-      "storage": "ondemand"
-    },
-    {
       "name": "ai-money-maker-handbook",
       "dir": "ai-money-maker-handbook",
       "upstream": "XiaomingX/ai-money-maker-handbook",
@@ -1161,13 +1148,14 @@
       "dir": "agent-reach",
       "upstream": "Panniantong/Agent-Reach",
       "fork": null,
-      "commit": "",
-      "type": "python",
-      "desc": "给 AI 智能体装上全网之眼，支持读取与搜索 X(Twitter)、Reddit、YouTube 等平台",
-      "run": "按需拉取后按 README 配置 Python 环境或 MCP 接入",
+      "commit": "v1.6.3",
+      "type": "skill",
+      "skillName": "agent-reach",
+      "desc": "给 AI 智能体装上全网只读之眼（MIT，123.5k★）：一条 CLI 接入 14 个平台（默认 5 渠道 B站/V2EX/GitHub/YouTube/网页开箱即用，可选小红书/雪球/Boss/小宇宙/LinkedIn/Reddit/X 等），零 API 费、只读不发帖、登录态留本机，替代已删库 MediaCrawler 的正文/评论/字幕采集",
+      "run": "已从官方 GitHub 安装 v1.6.3 至 Python 3.15，PATH 快捷命令 C:\\Users\\dizey\\bin\\agent-reach.cmd，Skill 已装入 skills/agent-reach 与 ~/.agents/skills/agent-reach",
       "cat": "AI",
-      "local": "按需拉取",
-      "storage": "on-demand"
+      "local": "已就位",
+      "storage": "resident"
     },
     {
       "name": "worldmonitor",
@@ -2268,6 +2256,32 @@
       "desc": "Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选索引（CC0-1.0，250★，含中英双语与权限安全分级）",
       "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo biTQ-m/awesome-antigravity-plugins",
       "cat": "资源",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "xhs-downloader",
+      "dir": null,
+      "upstream": "JoeanAmier/XHS-Downloader",
+      "fork": null,
+      "commit": "",
+      "type": "tool",
+      "desc": "小红书（RedNote）无水印图文/视频/实况作品提取与批量采集工具（GPL-3.0，13.8k★）：与 Agent-Reach 互补，补齐无水印原图与视频素材下载缺口，替代已删库的 MediaCrawler",
+      "run": "按需拉取：fetch-project.ps1 -Repo JoeanAmier/XHS-Downloader（或从 Releases 下载可执行程序）",
+      "cat": "生活与科技",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "douyin-tiktok-download-api",
+      "dir": null,
+      "upstream": "Evil0ctal/Douyin_TikTok_Download_API",
+      "fork": null,
+      "commit": "",
+      "type": "python",
+      "desc": "抖音/TikTok 无水印视频下载与数据采集服务（Apache-2.0，22.2k★）：支持 CLI、REST API、AI Agent MCP Server 及离线语音转文字，与 Agent-Reach / XHS-Downloader 组合替代已删库的 MediaCrawler",
+      "run": "按需拉取：fetch-project.ps1 -Repo Evil0ctal/Douyin_TikTok_Download_API（提供 CLI 与 MCP Server）",
+      "cat": "生活与科技",
       "local": "按需拉取",
       "storage": "on-demand"
     }

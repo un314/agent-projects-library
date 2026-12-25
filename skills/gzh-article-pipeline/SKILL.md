@@ -55,9 +55,14 @@ python3 scripts/check_setup.py --json
 
 ### 阶段零：爆款选品准则与高转化选题引擎 (模式 A 专用)
 > 🚨 **渐进加载指令**：执行本阶段前，必须调用 `view_file` 查阅 `references/topic_selection.md`（包含 GhostTrack 2万读、GhostDownloader 7.2千读实战模型、六道立项生死门、平台版权防火墙与**【死刑复核机制】**）。
-> 🔥 **AI 热点双引擎强制联查规则（`aihot` × `last30days` 双结合 · 2026-12-03 新增）**：凡涉及 **“AI 热点 / 今天新出什么 AI 工具 / 最近 AI 圈大事”** 选题，**严禁只凭普通网页搜索或记忆拼凑**，必须严格执行两步联查：
-> 1. **实时首发雷达（已安装的 `aihot` Skill）**：读取 `aihot` 的 `latest` / `hot` / `daily` 与对应事件 `stories` 脉络，锁定**过去 24 小时真实发生的一手 AI 发布与精确北京时间**；
-> 2. **社区真热度与槽点雷达（已安装的 `last30days` Skill）**：遵循 `last30days` 运行契约，运行 `--discover "AI"` 或针对 `aihot` 候选词运行 `last30days.py`（`--plan - --emit=compact`），穿透拉取 HN / YouTube / Reddit / GitHub / V2EX / 掘金近 30 天真实播放量、讨论热度与一线翻车吐槽，筛掉“只有大厂通稿、大众毫不关心”的假热点，提炼出带**真实槽点与实操对比角度**的高转化选题。
+> 🔥 **AI 热点双引擎强制联查规则（`NewsHub` × `Agent-Reach` 零 Token 初筛 · 2026-12-25 实装升级）**：凡涉及 **“AI 热点 / 今天新出什么 AI 工具 / 最近 AI 圈大事”** 选题，**严禁只凭普通网页搜索或记忆拼凑，也不要烧旗舰模型去扫原始信息流**，必须先运行本地零 Token 采集初筛管道：
+> ```bash
+> py D:\智能体公司\08_机房\工具\v0.3\media_scout_pipeline.py --top 8
+> # 如需围绕特定话题穿透 B站/YouTube 实测与槽点：
+> py D:\智能体公司\08_机房\工具\v0.3\media_scout_pipeline.py --query "<关键词>" --top 8
+> ```
+> 1. **实时首发雷达（`NewsHub` 公开接口）**：自动拉取过去 24 小时一手 AI 发布与热榜，精确锚定北京时间与原文链接；
+> 2. **社区真热度与槽点雷达（本地 `Agent-Reach` CLI）**：并发穿透 B站热门、V2EX 热帖、YouTube/B站搜索及小红书（按需 `agent-reach add xiaohongshu`），按高 eCPM 权重与反黑话规则确定性打分去重，筛掉“只有大厂通稿、大众毫不关心”的假热点，再交由旗舰模型做标题与角度精加工。
 > 🛰️ **实证数据雷达与推荐流生存预测 (Empirical Viability Gatekeeper)**：优先读取 `references/account_empirical_profile.json`（由数据诊断工具自动生成）。
 > - **若文件存在**：提取本号常读私域基准线（如 105~157 阅）、近期爆款冠军（如《旧iPad别扔》4,082阅/85.9%推荐）、以及近期熔断题材黑名单（如百度网盘加速/小号反查等零推荐案例）。对当前候选选题进行**【公域算法生存率预测】**，凡命中近期熔断模式（如专业度过高/公域CTR低）的选题，必须强制要求标题降维泛化或一票否决！
 > - **若文件不存在**：优雅降级（Graceful Fallback），直接遵循 `references/topic_selection.md` 静态规则执行，流程绝不中断。

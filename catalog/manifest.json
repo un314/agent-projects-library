@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T11:15:00+08:00",
+  "generatedAt": "2026-12-25T11:18:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2215,6 +2215,59 @@
       "desc": "网站流量逆向生成强类型 API 客户端与 MCP 服务工具（MIT，Python）：捕获浏览器 HAR 流量生成 10 种语言客户端/CLI/MCP，支持纯本地 Ollama isolated 脱敏模式（自动剔除凭证与 Cookie）",
       "run": "按需拉取：fetch-project.ps1 -Name reverse-api-engineer（或 pip install reverse-api-engineer）",
       "cat": "工具",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "unbloat",
+      "dir": "unbloat",
+      "upstream": "GaryChen21/unbloat",
+      "fork": null,
+      "commit": "682c2e9",
+      "type": "skill",
+      "skillName": "unbloat",
+      "desc": "零依赖纯 Python 字节级无损上下文折叠、5 分钟缓存 TTL 盈亏调度与 Antigravity 会话膨胀审计技能（MIT，18★）：将大日志/Diff/JSON 折叠为带行号索引摘要，支持原样回取、单版白板、死胡同分支隔离与离线日志膨胀体检",
+      "run": "已装入 skills/unbloat 与 ~/.agents/skills/unbloat；可直接运行 py C:\\Users\\dizey\\.agents\\skills\\unbloat\\scripts\\unbloat_run.py audit --limit 5",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "pydantic-monty",
+      "dir": null,
+      "upstream": "pydantic/monty",
+      "fork": null,
+      "commit": "96f3a8e",
+      "type": "python",
+      "desc": "Pydantic 开源 Rust 编写的毫秒级安全 Python 沙箱（MIT，9.9k★）：无需 Docker，默认隔离文件系统/环境变量/网络，仅通过宿主显式注入函数交互，原生提供 Windows Python 3.15 Wheel",
+      "run": "已全局安装至 Python 3.15（pydantic-monty 1.7.0）：from pydantic_monty import Monty",
+      "cat": "AI",
+      "local": "全局安装",
+      "storage": "resident"
+    },
+    {
+      "name": "opentiara-guard",
+      "dir": null,
+      "upstream": "openkeep/opentiara",
+      "fork": null,
+      "commit": "3cff1fa",
+      "type": "tool",
+      "desc": "AI 编码 Agent 与 MCP 零依赖运行时防火墙与投毒检测器（Apache-2.0，9★ 提纯版）：剥离 macOS/Android 端壳，提纯 Shell 反混淆（\\xNN/$IFS/引号拆字/花括号还原）、IMDS/浏览器凭证库检测及 mcp_config.json 与 tools/list 投毒审计融入 skill_audit_lite.py",
+      "run": "已融合至 D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_audit_lite.py 与 catalog/distilled/skillspector-static-guard/skill_audit_lite.py（20/20 自测全过）",
+      "cat": "AI",
+      "local": "已提纯",
+      "storage": "distilled"
+    },
+    {
+      "name": "awesome-antigravity-plugins",
+      "dir": null,
+      "upstream": "biTQ-m/awesome-antigravity-plugins",
+      "fork": null,
+      "commit": "f6f43e2",
+      "type": "docs",
+      "desc": "Google Antigravity 插件、UI Sidecar、MCP App、HUD 与技能精选索引（CC0-1.0，250★，含中英双语与权限安全分级）",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo biTQ-m/awesome-antigravity-plugins",
+      "cat": "资源",
       "local": "按需拉取",
       "storage": "on-demand"
     }

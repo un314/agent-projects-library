@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T11:18:00+08:00",
+  "generatedAt": "2026-12-26T16:50:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2282,6 +2282,72 @@
       "desc": "抖音/TikTok 无水印视频下载与数据采集服务（Apache-2.0，22.2k★）：支持 CLI、REST API、AI Agent MCP Server 及离线语音转文字，与 Agent-Reach / XHS-Downloader 组合替代已删库的 MediaCrawler",
       "run": "按需拉取：fetch-project.ps1 -Repo Evil0ctal/Douyin_TikTok_Download_API（提供 CLI 与 MCP Server）",
       "cat": "生活与科技",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "nanolize",
+      "dir": "nano-code2video",
+      "upstream": "NVlabs/nanolize",
+      "fork": null,
+      "commit": "1b81115",
+      "type": "skill",
+      "skillName": "nano-code2video",
+      "desc": "英伟达开源零冗余编程与代码生视频双技能及图简化引擎（Apache-2.0，3.2k★）：已提纯 `nano-coding` 与 `nano-code2video`（WebGL/Blender/Python2D/Three.js/C++/Audio 六栈极简渲染驱动与 capture.cjs 直连 ffmpeg 管道）至 catalog/distilled/nanolize-nano-skills 与 skills/nano-code2video",
+      "run": "skills/nano-code2video 与 catalog/distilled/nanolize-nano-skills/ 已就位；完整多语言能力图简化工具可按需 fetch-project.ps1 -Repo NVlabs/nanolize",
+      "cat": "AI",
+      "local": "已提纯",
+      "storage": "distilled"
+    },
+    {
+      "name": "video-editing-skill",
+      "dir": null,
+      "upstream": "kajisho5/video-editing-skill",
+      "fork": null,
+      "commit": "4512dbf",
+      "type": "skill",
+      "desc": "零第三方依赖的确定性视频剪辑图编译器（MIT，19★ 低星精品）：将类型化 JSON 编辑请求（trim/cut/concat/speed/fit/overlay）编译为带精确源-时间轴映射与 SHA-256 溯源的执行图，直连本机已装 ffmpeg-skill 执行（doctor --json 就绪、317 项单测通过）",
+      "run": "PYTHONPATH=D:\\github专用仓库\\agent-projects-library\\catalog\\distilled\\kajisho5-video-editing\\src py -m video_editing_skill doctor --json --ffmpeg-skill-dir C:\\Users\\dizey\\.agents\\skills\\ffmpeg-skill",
+      "cat": "工具",
+      "local": "已提纯",
+      "storage": "distilled"
+    },
+    {
+      "name": "antigravity-codex-monitor",
+      "dir": null,
+      "upstream": "Lyl101010/antigravity-codex-monitor",
+      "fork": null,
+      "commit": "b4d03fc",
+      "type": "plugin",
+      "desc": "Antigravity 2.x 原生 MCP App 并发监控与派单侧边栏（MIT，149★，zero CDP）：并发派单/中途纠偏/监控 Codex CLI 与 DeepSeek Harness (DSH)，内置 Followup Sidecar 零轮询回传与 Worktree 隔离",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo Lyl101010/antigravity-codex-monitor",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "gemini-skills",
+      "dir": null,
+      "upstream": "google-gemini/gemini-skills",
+      "fork": null,
+      "commit": "",
+      "type": "skillpack",
+      "desc": "Google Gemini 官方代理技能集（Apache-2.0，8.25k★）：含 gemini-api-dev/embeddings-rag/live-api-dev/omni-flash-api（4 项已常驻本机 ~/.agents/skills/）及 gemini-api-cli、genie-4-live-world",
+      "run": "核心 4 项技能已常驻 C:\\Users\\dizey\\.agents\\skills\\；其余可按需拉取：fetch-project.ps1 -Repo google-gemini/gemini-skills",
+      "cat": "AI",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "sylenix-guard",
+      "dir": null,
+      "upstream": "ANIMANxd/sylenix-guard",
+      "fork": null,
+      "commit": "",
+      "type": "go",
+      "desc": "AI Agent 与 MCP 工具流确定性污点追踪与授权网关（Apache-2.0，13★ 低星安全精品）：无模型介入的纯确定性策略门控，防止工具返回不可信内容污染会话后触发状态修改越权（支持 Windows）",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo ANIMANxd/sylenix-guard",
+      "cat": "AI",
       "local": "按需拉取",
       "storage": "on-demand"
     }

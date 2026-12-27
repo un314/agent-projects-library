@@ -1,0 +1,509 @@
+{
+  "canvas_config": {
+    "height": 1080,
+    "ratio": "16:9",
+    "width": 1920
+  },
+  "color_space": 0,
+  "config": {
+    "adjust_max_index": 1,
+    "attachment_info": [],
+    "combination_max_index": 1,
+    "export_range": null,
+    "extract_audio_last_index": 1,
+    "lyrics_recognition_id": "",
+    "lyrics_sync": true,
+    "lyrics_taskinfo": [],
+    "maintrack_adsorb": true,
+    "material_save_mode": 0,
+    "multi_language_current": "none",
+    "multi_language_list": [],
+    "multi_language_main": "none",
+    "multi_language_mode": "none",
+    "original_sound_last_index": 1,
+    "record_audio_last_index": 1,
+    "sticker_max_index": 1,
+    "subtitle_keywords_config": null,
+    "subtitle_recognition_id": "",
+    "subtitle_sync": true,
+    "subtitle_taskinfo": [],
+    "system_font_list": [],
+    "video_mute": false,
+    "zoom_info_params": null
+  },
+  "cover": null,
+  "create_time": 1735200000,
+  "duration": 24000000,
+  "extra_info": null,
+  "fps": 30,
+  "free_render_index_mode_on": false,
+  "group_container": null,
+  "id": "CB-SAMPLE-CAPCUT-DRAFT-001",
+  "keyframe_graph_list": [],
+  "keyframes": {
+    "adjusts": [],
+    "audios": [],
+    "effects": [],
+    "filters": [],
+    "handwrites": [],
+    "stickers": [],
+    "texts": [],
+    "videos": []
+  },
+  "last_modified_platform": {
+    "app_id": 3704,
+    "app_source": "lv",
+    "app_version": "5.9.0",
+    "os": "mac"
+  },
+  "platform": {
+    "app_id": 3704,
+    "app_source": "lv",
+    "app_version": "5.9.0",
+    "os": "mac"
+  },
+  "materials": {
+    "ai_translates": [],
+    "audio_balances": [],
+    "audio_effects": [],
+    "audio_fades": [],
+    "audio_track_indexes": [],
+    "audios": [
+      {
+        "id": "aud_vo_001",
+        "name": "Voiceover_Master.wav",
+        "path": "/Users/creator/Footage/ProductLaunch/Audio/Voiceover_Master.wav",
+        "duration": 24000000,
+        "type": "extract_music"
+      },
+      {
+        "id": "aud_bgm_002",
+        "name": "Midnight_Synth_BGM.wav",
+        "path": "/Users/creator/Footage/ProductLaunch/Audio/Midnight_Synth_BGM.wav",
+        "duration": 30000000,
+        "type": "music"
+      }
+    ],
+    "beats": [],
+    "canvases": [],
+    "chromas": [],
+    "color_curves": [],
+    "digital_humans": [],
+    "drafts": [],
+    "effects": [
+      {
+        "id": "flt_glow_001",
+        "name": "Soft Glow Pro",
+        "category_name": "Beauty Filter",
+        "value": 0.65
+      }
+    ],
+    "flowers": [],
+    "green_screens": [],
+    "handwrites": [],
+    "hsl": [],
+    "images": [],
+    "log_color_wheels": [],
+    "loudnesses": [],
+    "manual_deformations": [],
+    "masks": [],
+    "material_animations": [],
+    "material_colors": [],
+    "multi_language_refs": [],
+    "placeholders": [],
+    "plugin_effects": [],
+    "primary_color_wheels": [],
+    "realtime_denoises": [],
+    "shapes": [],
+    "smart_crops": [],
+    "smart_relights": [],
+    "sound_channel_mappings": [],
+    "speeds": [
+      { "id": "spd_100", "mode": 0, "speed": 1.0, "type": "speed", "curve_speed": null },
+      { "id": "spd_150", "mode": 0, "speed": 1.5, "type": "speed", "curve_speed": null },
+      { "id": "spd_050", "mode": 0, "speed": 0.5, "type": "speed", "curve_speed": null }
+    ],
+    "stickers": [
+      {
+        "id": "stk_arrow_001",
+        "name": "Viral Arrow Bounce",
+        "category_name": "Animated Sticker"
+      }
+    ],
+    "tail_leaders": [],
+    "text_templates": [],
+    "texts": [
+      {
+        "id": "txt_001",
+        "type": "text",
+        "content": "{\"text\":\"Stop paying $99 to move CapCut drafts into DaVinci Resolve.\",\"styles\":[{\"range\":[0,58],\"size\":8,\"bold\":true,\"fill\":{\"alpha\":1,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1,\"color\":[1,1,1]}}}}]}"
+      },
+      {
+        "id": "txt_002",
+        "type": "text",
+        "content": "{\"text\":\"One CLI command converts multi-track cuts, speed ramps & captions.\",\"styles\":[{\"range\":[0,66],\"size\":8,\"bold\":true,\"fill\":{\"alpha\":1,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1,\"color\":[1,0.92,0.4]}}}}]}"
+      },
+      {
+        "id": "txt_003",
+        "type": "text",
+        "content": "{\"text\":\"Proprietary filters become yellow NLE timeline markers — zero silent loss.\",\"styles\":[{\"range\":[0,74],\"size\":8,\"bold\":true,\"fill\":{\"alpha\":1,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1,\"color\":[1,1,1]}}}}]}"
+      },
+      {
+        "id": "txt_004",
+        "type": "text",
+        "content": "{\"text\":\"剪映草稿 3 秒无损转达芬奇 / Premiere，还支持 git diff 可视化对比。\",\"styles\":[{\"range\":[0,44],\"size\":8,\"bold\":true,\"fill\":{\"alpha\":1,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1,\"color\":[0.45,0.9,1]}}}}]}"
+      },
+      {
+        "id": "txt_005",
+        "type": "text",
+        "content": "{\"text\":\"MIT Open Source · Run npx cutbridge ui right now.\",\"styles\":[{\"range\":[0,49],\"size\":8,\"bold\":true,\"fill\":{\"alpha\":1,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1,\"color\":[1,1,1]}}}}]}"
+      }
+    ],
+    "time_marks": [
+      {
+        "id": "tm_001",
+        "title": "Hook Beat Drop",
+        "note": "Align B-roll punch-in with vocal emphasis",
+        "time": 5000000,
+        "color": "cyan"
+      }
+    ],
+    "transitions": [
+      {
+        "id": "trn_dissolve_001",
+        "name": "Cross Dissolve",
+        "duration": 500000,
+        "type": "transition",
+        "is_overlap": true
+      }
+    ],
+    "video_effects": [],
+    "video_trackings": [],
+    "videos": [
+      {
+        "id": "vid_hook_001",
+        "material_name": "Hook_Open.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/A-Roll/Hook_Open.mov",
+        "duration": 15000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      },
+      {
+        "id": "vid_demo_002",
+        "material_name": "Studio_Demo_A.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/A-Roll/Studio_Demo_A.mov",
+        "duration": 20000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      },
+      {
+        "id": "vid_filler_003",
+        "material_name": "Bloopers_Filler.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/A-Roll/Bloopers_Filler.mov",
+        "duration": 10000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      },
+      {
+        "id": "vid_slowmo_004",
+        "material_name": "Product_SlowMo.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/A-Roll/Product_SlowMo.mov",
+        "duration": 12000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      },
+      {
+        "id": "vid_cta_005",
+        "material_name": "Closing_CTA.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/A-Roll/Closing_CTA.mov",
+        "duration": 10000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      },
+      {
+        "id": "vid_broll_006",
+        "material_name": "Terminal_CLI_Broll.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/B-Roll/Terminal_CLI_Broll.mov",
+        "duration": 12000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      },
+      {
+        "id": "vid_broll_007",
+        "material_name": "Timeline_Waveform_Overlay.mov",
+        "path": "/Users/creator/Footage/ProductLaunch/B-Roll/Timeline_Waveform_Overlay.mov",
+        "duration": 10000000,
+        "width": 1920,
+        "height": 1080,
+        "type": "video"
+      }
+    ],
+    "vocal_beautifys": [],
+    "vocal_separations": []
+  },
+  "mutable_config": null,
+  "name": "ProductLaunch_Ep04_CapCut",
+  "new_version": "110.0.0",
+  "relationships": [],
+  "render_index_track_mode_on": false,
+  "retouch_cover": null,
+  "source": "default",
+  "static_cover_image_path": "",
+  "time_marks": null,
+  "tracks": [
+    {
+      "attribute": 0,
+      "flag": 0,
+      "id": "trk_v1",
+      "is_default_name": true,
+      "name": "V1 Main A-Roll",
+      "type": "video",
+      "segments": [
+        {
+          "id": "seg_v1_hook",
+          "material_id": "vid_hook_001",
+          "source_timerange": { "start": 1000000, "duration": 5000000 },
+          "target_timerange": { "start": 0, "duration": 5000000 },
+          "speed": 1.0,
+          "volume": 1.0,
+          "visible": true,
+          "extra_material_refs": ["spd_100", "flt_glow_001"],
+          "clip": {
+            "alpha": 1.0,
+            "rotation": 0.0,
+            "scale": { "x": 1.0, "y": 1.0 },
+            "transform": { "x": 0.0, "y": 0.0 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        },
+        {
+          "id": "seg_v1_demo",
+          "material_id": "vid_demo_002",
+          "source_timerange": { "start": 2000000, "duration": 9000000 },
+          "target_timerange": { "start": 5000000, "duration": 6000000 },
+          "speed": 1.5,
+          "volume": 1.0,
+          "visible": true,
+          "extra_material_refs": ["spd_150"],
+          "clip": {
+            "alpha": 1.0,
+            "rotation": 0.0,
+            "scale": { "x": 1.05, "y": 1.05 },
+            "transform": { "x": 0.0, "y": 0.0 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        },
+        {
+          "id": "seg_v1_filler",
+          "material_id": "vid_filler_003",
+          "source_timerange": { "start": 0, "duration": 3000000 },
+          "target_timerange": { "start": 11000000, "duration": 3000000 },
+          "speed": 1.0,
+          "volume": 1.0,
+          "visible": true,
+          "extra_material_refs": ["spd_100"],
+          "clip": {
+            "alpha": 1.0,
+            "rotation": 0.0,
+            "scale": { "x": 1.0, "y": 1.0 },
+            "transform": { "x": 0.0, "y": 0.0 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        },
+        {
+          "id": "seg_v1_slowmo",
+          "material_id": "vid_slowmo_004",
+          "source_timerange": { "start": 1000000, "duration": 3000000 },
+          "target_timerange": { "start": 14000000, "duration": 6000000 },
+          "speed": 0.5,
+          "volume": 0.5,
+          "visible": true,
+          "extra_material_refs": ["spd_050", "trn_dissolve_001"],
+          "clip": {
+            "alpha": 1.0,
+            "rotation": 0.0,
+            "scale": { "x": 1.0, "y": 1.0 },
+            "transform": { "x": 0.0, "y": 0.0 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        },
+        {
+          "id": "seg_v1_cta",
+          "material_id": "vid_cta_005",
+          "source_timerange": { "start": 0, "duration": 4000000 },
+          "target_timerange": { "start": 20000000, "duration": 4000000 },
+          "speed": 1.0,
+          "volume": 1.0,
+          "visible": true,
+          "extra_material_refs": ["spd_100"],
+          "clip": {
+            "alpha": 1.0,
+            "rotation": 0.0,
+            "scale": { "x": 1.0, "y": 1.0 },
+            "transform": { "x": 0.0, "y": 0.0 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        }
+      ]
+    },
+    {
+      "attribute": 0,
+      "flag": 0,
+      "id": "trk_v2",
+      "is_default_name": false,
+      "name": "V2 B-Roll Overlay",
+      "type": "video",
+      "segments": [
+        {
+          "id": "seg_v2_cli",
+          "material_id": "vid_broll_006",
+          "source_timerange": { "start": 0, "duration": 4000000 },
+          "target_timerange": { "start": 5500000, "duration": 4000000 },
+          "speed": 1.0,
+          "volume": 0.0,
+          "visible": true,
+          "extra_material_refs": ["spd_100"],
+          "clip": {
+            "alpha": 0.92,
+            "rotation": 0.0,
+            "scale": { "x": 0.72, "y": 0.72 },
+            "transform": { "x": 0.18, "y": 0.12 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        },
+        {
+          "id": "seg_v2_wave",
+          "material_id": "vid_broll_007",
+          "source_timerange": { "start": 0, "duration": 3500000 },
+          "target_timerange": { "start": 15000000, "duration": 3500000 },
+          "speed": 1.0,
+          "volume": 0.0,
+          "visible": true,
+          "extra_material_refs": ["spd_100"],
+          "clip": {
+            "alpha": 0.85,
+            "rotation": 0.0,
+            "scale": { "x": 0.8, "y": 0.8 },
+            "transform": { "x": 0.0, "y": -0.1 },
+            "flip": { "horizontal": false, "vertical": false }
+          }
+        }
+      ]
+    },
+    {
+      "attribute": 0,
+      "flag": 0,
+      "id": "trk_a1",
+      "is_default_name": false,
+      "name": "A1 Voiceover",
+      "type": "audio",
+      "segments": [
+        {
+          "id": "seg_a1_vo",
+          "material_id": "aud_vo_001",
+          "source_timerange": { "start": 0, "duration": 23500000 },
+          "target_timerange": { "start": 0, "duration": 23500000 },
+          "speed": 1.0,
+          "volume": 1.0,
+          "visible": true,
+          "extra_material_refs": ["spd_100"]
+        }
+      ]
+    },
+    {
+      "attribute": 0,
+      "flag": 0,
+      "id": "trk_a2",
+      "is_default_name": false,
+      "name": "A2 BGM",
+      "type": "audio",
+      "segments": [
+        {
+          "id": "seg_a2_bgm",
+          "material_id": "aud_bgm_002",
+          "source_timerange": { "start": 0, "duration": 24000000 },
+          "target_timerange": { "start": 0, "duration": 24000000 },
+          "speed": 1.0,
+          "volume": 0.2512,
+          "visible": true,
+          "extra_material_refs": ["spd_100"]
+        }
+      ]
+    },
+    {
+      "attribute": 0,
+      "flag": 0,
+      "id": "trk_t1",
+      "is_default_name": false,
+      "name": "T1 Bilingual Captions",
+      "type": "text",
+      "segments": [
+        {
+          "id": "seg_t1_1",
+          "material_id": "txt_001",
+          "target_timerange": { "start": 300000, "duration": 4200000 },
+          "visible": true,
+          "extra_material_refs": [],
+          "clip": { "alpha": 1.0, "rotation": 0, "scale": { "x": 1, "y": 1 }, "transform": { "x": 0, "y": -0.7 } }
+        },
+        {
+          "id": "seg_t1_2",
+          "material_id": "txt_002",
+          "target_timerange": { "start": 5000000, "duration": 5400000 },
+          "visible": true,
+          "extra_material_refs": [],
+          "clip": { "alpha": 1.0, "rotation": 0, "scale": { "x": 1, "y": 1 }, "transform": { "x": 0, "y": -0.7 } }
+        },
+        {
+          "id": "seg_t1_3",
+          "material_id": "txt_003",
+          "target_timerange": { "start": 11000000, "duration": 4200000 },
+          "visible": true,
+          "extra_material_refs": [],
+          "clip": { "alpha": 1.0, "rotation": 0, "scale": { "x": 1, "y": 1 }, "transform": { "x": 0, "y": -0.7 } }
+        },
+        {
+          "id": "seg_t1_4",
+          "material_id": "txt_004",
+          "target_timerange": { "start": 15600000, "duration": 4000000 },
+          "visible": true,
+          "extra_material_refs": [],
+          "clip": { "alpha": 1.0, "rotation": 0, "scale": { "x": 1, "y": 1 }, "transform": { "x": 0, "y": -0.7 } }
+        },
+        {
+          "id": "seg_t1_5",
+          "material_id": "txt_005",
+          "target_timerange": { "start": 20000000, "duration": 3800000 },
+          "visible": true,
+          "extra_material_refs": [],
+          "clip": { "alpha": 1.0, "rotation": 0, "scale": { "x": 1, "y": 1 }, "transform": { "x": 0, "y": -0.7 } }
+        }
+      ]
+    },
+    {
+      "attribute": 0,
+      "flag": 0,
+      "id": "trk_stk1",
+      "is_default_name": false,
+      "name": "Stickers",
+      "type": "sticker",
+      "segments": [
+        {
+          "id": "seg_stk_1",
+          "material_id": "stk_arrow_001",
+          "target_timerange": { "start": 5500000, "duration": 2500000 },
+          "visible": true,
+          "extra_material_refs": []
+        }
+      ]
+    }
+  ],
+  "update_time": 1735201000,
+  "version": 360000
+}

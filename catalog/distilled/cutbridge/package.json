@@ -1,0 +1,73 @@
+{
+  "name": "cutbridge",
+  "version": "0.3.0",
+  "description": "Pandoc + git diff + Conform/Ripple + Pre-Delivery Linter for Video Timelines — bidirectional NLE converter (CapCut/Jianying, DaVinci Resolve FCPXML v1.10, Premiere xmeml, OTIO, CMX3600 EDL, shot-manifest v1.0, SRT/VTT/ASS), exact frame-rate conform, timeline ripple edit, keyframes/fades/Reel Name synthesis, transform/concat/batch, Resolve Marker CSV, Cinema Grading Suite Web Studio, and 11-tool MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "xixihhhh",
+  "homepage": "https://xixihhhh.github.io/cutbridge/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xixihhhh/cutbridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xixihhhh/cutbridge/issues"
+  },
+  "keywords": [
+    "capcut",
+    "jianying",
+    "davinci-resolve",
+    "fcpxml",
+    "premiere-pro",
+    "xmeml",
+    "opentimelineio",
+    "otio",
+    "edl",
+    "nle",
+    "video-editing",
+    "timeline",
+    "converter",
+    "git-diff",
+    "shot-manifest",
+    "mcp",
+    "mcp-server",
+    "ai-video",
+    "cli"
+  ],
+  "bin": {
+    "cutbridge": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples",
+    "skills",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "description": "去塑料味设计风格预设卡。在生成 PPT、UI、图标、平面或视频分镜时，直接按 id 点名调用；新发现的好看风格随时追加。",
+  "presets": [
+    {
+      "id": "S01",
+      "name": "瑞士网格编辑风 (Swiss Editorial)",
+      "scenarios": ["PPT", "品牌提案", "海报", "长图文"],
+      "palette": {
+        "background": "#F4F3EE",
+        "surface": "#EAE8E0",
+        "text_primary": "#141413",
+        "text_secondary": "#5C5B57",
+        "accent": "#C83E2B",
+        "border": "rgba(20, 20, 19, 0.14)"
+      },
+      "typography": {
+        "heading": "无衬线粗黑体 (Helvetica Neue / Inter / 思源黑体 Bold)，字距 -0.03em",
+        "body": "等宽或中性无衬线体，行高 1.55，最多 2 种字体"
+      },
+      "layout_rules": ["严格 12 列网格与左对齐基线", "有效留白 >= 40%", "用 1px 细线与编号(01/02/03)分割区块"],
+      "anti_plastic_negative": "禁用渐变背景、禁用阴影卡片、禁用圆角徽章、禁用蓝紫科技色"
+    },
+    {
+      "id": "S02",
+      "name": "高净值极简咨询风 (Executive Minimal)",
+      "scenarios": ["商业计划书 PPT", "汇报演示", "数据报告"],
+      "palette": {
+        "background": "#FAF9F6",
+        "surface": "#FFFFFF",
+        "text_primary": "#111827",
+        "text_secondary": "#6B7280",
+        "accent": "#1E3A5F",
+        "accent_secondary": "#B45309",
+        "border": "#E5E7EB"
+      },
+      "typography": {
+        "heading": "清晰无衬线体 (Inter / 苹方 / 思源黑体 SemiBold)，标题即结论",
+        "body": "正文 14-16pt，核心数字放大至 48-64pt"
+      },
+      "layout_rules": ["每页仅 1 个核心论点", "图表去网格线与 3D 效果，直接标注数值", "大留白+微弱灰底分区"],
+      "anti_plastic_negative": "禁用蓝渐变顶栏、禁用立体饼图、禁用文字墙、禁用廉价扁平矢量小人"
+    },
+    {
+      "id": "S03",
+      "name": "Linear 工程暗黑风 (Precision Dark UI)",
+      "scenarios": ["SaaS UI", "开发工具", "产品官网", "深色 PPT"],
+      "palette": {
+        "background": "#0B0C0E",
+        "surface": "#14161A",
+        "surface_elevated": "#1C1F26",
+        "text_primary": "#F3F4F6",
+        "text_secondary": "#8B919E",
+        "accent": "#E2E8F0",
+        "border": "rgba(255, 255, 255, 0.08)"
+      },
+      "typography": {
+        "heading": "Inter / Geist / 思源黑体 Medium",
+        "mono": "JetBrains Mono / SF Mono 用于数字、标签与状态"
+      },
+      "layout_rules": ["1px 极细高光边框与背景明度阶梯分层", "圆角克制在 6px-10px", "图标统一 1.5px 线性单色"],
+      "anti_plastic_negative": "禁用大面积霓虹发光、禁用赛博蓝紫渐变、禁用厚重毛玻璃光球"
+    },
+    {
+      "id": "S04",
+      "name": "工业实体触感风 (Tactile Hardware UI)",
+      "scenarios": ["硬件/消费电子 UI", "效率工具", "图标设计", "产品官网"],
+      "palette": {
+        "background": "#ECEBE6",
+        "surface": "#F7F6F2",
+        "text_primary": "#1A1A19",
+        "text_secondary": "#6E6D68",
+        "accent": "#E85D04",
+        "border": "#D6D4CC"
+      },
+      "typography": {
+        "heading": "几何无衬线体 + 等宽数字，参考 Dieter Rams / Teenage Engineering",
+        "body": "高对比清晰小字，具备实体仪表感"
+      },
+      "layout_rules": ["微弱 1px 内高光与浅漫反射阴影", "单一物理强调色(#E85D04)点缀高频入口", "规整硬件面板网格"],
+      "anti_plastic_negative": "禁用油腻拟物反光、禁用花哨多色图标、禁用无逻辑浮动元素"
+    },
+    {
+      "id": "S05",
+      "name": "日式纸媒杂志风 (Editorial Print)",
+      "scenarios": ["公众号配图", "生活方式海报", "艺术方案", "画册"],
+      "palette": {
+        "background": "#F5F2EB",
+        "surface": "#EAE4D7",
+        "text_primary": "#22201E",
+        "text_secondary": "#736C63",
+        "accent": "#4A5D4E",
+        "border": "rgba(34, 32, 30, 0.12)"
+      },
+      "typography": {
+        "heading": "宋体/明朝体 (思源宋体 / Shippori Mincho) 配极小号无衬线英文注释",
+        "body": "宽松行高 1.75，善用大面积留白呼应主体"
+      },
+      "layout_rules": ["极轻微特种纸纤维纹理(3%-6%)", "图片干脆裁切无大圆角", "文字退居画框边缘"],
+      "anti_plastic_negative": "禁用发光字、禁用描边艺术字、禁用高饱和滤镜、禁用拥挤贴纸"
+    },
+    {
+      "id": "S06",
+      "name": "胶片纪实自然光 (35mm Natural Film)",
+      "scenarios": ["视频关键帧", "人物/场景分镜", "写实美术概念图"],
+      "prompt_positive_snippet": "shot on 35mm film, Kodak Portra 400, natural soft window light, candid documentary framing, authentic surface texture, subtle film grain, muted natural color palette, realistic shadow falloff",
+      "anti_plastic_negative": "plastic skin, glossy 3D render, CGI look, studio ring light, oversaturated neon, HDR over-sharpened, symmetrical AI composition"
+    },
+    {
+      "id": "S07",
+      "name": "A24 电影氛围构图 (Cinematic Atmospheric)",
+      "scenarios": ["短片/宣传片分镜", "故事关键帧", "情绪视觉封面"],
+      "prompt_positive_snippet": "cinematic still frame, 35mm anamorphic lens, motivated practical lighting, deep atmospheric shadows, foreground depth, restrained desaturated color grading, organic film grain, quiet editorial mood",
+      "anti_plastic_negative": "cyberpunk neon pink-blue, stock photo smile, flat even lighting, hyper-polished 3D render, exaggerated lens flare, oversaturated teal and orange"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T11:25:00+08:00",
+  "generatedAt": "2026-12-27T22:36:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2466,6 +2466,19 @@
       "desc": "中国大陆法与域外法离线 DSH 插件与技能包（MIT，0★ 小众垂直工具）：内含 2,220 部法规 / 75,444 条法条离线语料、7 个法条检索核验/计算工具与合同审查/诉讼实务技能",
       "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo lijiajun1997/cn-law-skills",
       "cat": "资源",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "ncnn",
+      "dir": null,
+      "upstream": "Tencent/ncnn",
+      "fork": null,
+      "commit": "660ad00",
+      "type": "cpp",
+      "desc": "腾讯开源移动端跨平台高性能神经网络前向推理框架（BSD-3-Clause，24.3k★，C++/Vulkan）：无第三方依赖、支持 Android/iOS 端侧 ARM/Vulkan 加速，适用于原生 App 离线实时姿态估计、健身动作计数与视觉小模型部署",
+      "run": "按需拉取（立项 Android/iOS 原生 App 时集成预编译包或源码）：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo Tencent/ncnn",
+      "cat": "AI",
       "local": "按需拉取",
       "storage": "on-demand"
     }

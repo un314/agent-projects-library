@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T15:10:00+08:00",
+  "generatedAt": "2026-12-29T01:05:17+08:00",
   "repo": "un314/agent-projects-library",
-  "count": 70,
+  "count": 71,
   "skills": [
     {
       "dir": "acctedu-budget-assistant",
@@ -269,6 +269,14 @@
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/gzh-article-pipeline"
     },
     {
+      "dir": "nuwa-skill",
+      "name": "huashu-nuwa",
+      "description": "女娲造人：输入人名/主题/甚至只是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。 两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。 触发词：「造skill」「蒸馏XX」「女娲」「造人」「XX的思维方式」「做个XX视角」「更新XX的skill」「升级XX的skill」。 模糊需求也触发：「我想提升决策质量」「有没有一种思维方式能帮我...」「我需要一个思维顾问」。 English triggers: \"distill [person]\", \"nuwa\", \"create a [person] perspective skill\", \"how does [person] think\", \"I need a thinking advisor\".",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/nuwa-skill",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/nuwa-skill"
+    },
+    {
       "dir": "iga-pages",
       "name": "iga-pages",
       "description": "Deploy frontend, full-stack, and AI agent projects to IGA Pages. Use for deployments or IGA Pages development with Pages Functions, logs, @iga-pages/agent, or @iga-pages/blob. Do not use for unrelated backend work.",
@@ -339,14 +347,6 @@
       "github_repo": "un314/agent-projects-library",
       "github_path": "skills/newshub",
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/newshub"
-    },
-    {
-      "dir": "nuwa-skill",
-      "name": "huashu-nuwa",
-      "description": "女娲造人：输入人名/主题/甚至只是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。 两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。 触发词：「造skill」「蒸馏XX」「女娲」「造人」「XX的思维方式」「做个XX视角」「更新XX的skill」「升级XX的skill」。 模糊需求也触发：「我想提升决策质量」「有没有一种思维方式能帮我...」「我需要一个思维顾问」。 English triggers: \"distill [person]\", \"nuwa\", \"create a [person] perspective skill\", \"how does [person] think\", \"I need a thinking advisor\".",
-      "github_repo": "un314/agent-projects-library",
-      "github_path": "skills/nuwa-skill",
-      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/nuwa-skill"
     },
     {
       "dir": "paper-research",
@@ -451,6 +451,14 @@
       "github_repo": "un314/agent-projects-library",
       "github_path": "skills/theme-factory",
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/theme-factory"
+    },
+    {
+      "dir": "ui-micro-interactions",
+      "name": "ui-micro-interactions",
+      "description": "前端微交互物理缓动参数、SVG 路径动画与可折叠/玻璃拟态侧边栏状态联动规范。 Use when 实现或调优 Web 控件级微交互动效（按钮弹簧按压、分段开关挤压拉伸、SVG 描边接力、滑块数值同频、等宽数字缓停计数）及可折叠图标轨或玻璃拟态侧边栏状态联动。 Do not use for 静态页面栅格/断点/间距体系选型（改用 design-system-layouts）或后端/脚本/非交互页面开发。",
+      "github_repo": "un314/agent-skills-vault",
+      "github_path": "skills/ui-micro-interactions",
+      "fetch_command": "py \"D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_vault.py\" mount ui-micro-interactions"
     },
     {
       "dir": "ui-ux-pro-max",

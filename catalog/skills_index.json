@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:16:27+08:00",
+  "generatedAt": "2026-12-29T01:24:20+08:00",
   "repo": "un314/agent-projects-library",
   "count": 72,
   "skills": [
@@ -112,9 +112,9 @@
       "dir": "card-design",
       "name": "card-design",
       "description": "社媒卡片、竖版海报、信息图与封面视觉美术设计系统（9 套中文命名风格、配色 hex、中文字体层级、满画幅布局法则与 PNG 死空白自动质检脚本）。 Use when 生成或优化小红书知识卡、1080×1920 竖版营销海报、16:9 横版金句/数据卡、对比图、封面排版配色，或排查平面视觉死空白与 AI 廉价感。 Do not use for 交互式 Web 应用布局栅格（改用 design-system-layouts）或控件微交互动效（改用 ui-micro-interactions）。",
-      "github_repo": "un314/agent-skills-vault",
-      "github_path": "skills/card-design",
-      "fetch_command": "py \"D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_vault.py\" mount card-design"
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "design-vault/systems/card-design",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/systems/card-design"
     },
     {
       "dir": "cet4-sprint",
@@ -160,17 +160,17 @@
       "dir": "design-aesthetic-vault",
       "name": "design-aesthetic-vault",
       "description": "全站 UI 设计、微交互动效、平面美术、PPT 与视频分镜视觉总入口与反塑料味风格基因库。 Use when 启动任何 UI 界面、交互动效、平面海报、社媒卡片、图标、PPT 演示或视频关键帧/分镜设计任务前，用于检索全站既有设计资产、锁定去塑料味风格预设与顶级参考源。 Do not use for 纯后端逻辑、数据脚本、纯文本写作或无视觉呈现需求的技术任务。",
-      "github_repo": "un314/agent-skills-vault",
-      "github_path": "skills/design-aesthetic-vault",
-      "fetch_command": "py \"D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_vault.py\" mount design-aesthetic-vault"
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "design-vault/aesthetic-hub",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/aesthetic-hub"
     },
     {
       "dir": "design-system-layouts",
       "name": "design-system-layouts",
       "description": "基于 6 大官方设计系统（Apple HIG、Google Material Design 3、Microsoft Fluent 2、IBM Carbon、Atlassian Design System、Ant Design）的离线布局、栅格、间距、断点与触控热区数值规范参考技能。 触发场景：进行前端页面布局、栅格系统设计、间距 Token 选型、响应式断点规划、移动端触控热区校验、跨端自适应适配，或明确参考 Apple HIG / Material Design 3 / Fluent 2 / IBM Carbon / Atlassian / Ant Design 布局规范时触发。",
       "github_repo": "un314/agent-projects-library",
-      "github_path": "skills/design-system-layouts",
-      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/design-system-layouts"
+      "github_path": "design-vault/systems/design-system-layouts",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/systems/design-system-layouts"
     },
     {
       "dir": "diagnosing-superpowers",
@@ -464,9 +464,9 @@
       "dir": "ui-micro-interactions",
       "name": "ui-micro-interactions",
       "description": "前端微交互物理缓动参数、SVG 路径动画与可折叠/玻璃拟态侧边栏状态联动规范。 Use when 实现或调优 Web 控件级微交互动效（按钮弹簧按压、分段开关挤压拉伸、SVG 描边接力、滑块数值同频、等宽数字缓停计数）及可折叠图标轨或玻璃拟态侧边栏状态联动。 Do not use for 静态页面栅格/断点/间距体系选型（改用 design-system-layouts）或后端/脚本/非交互页面开发。",
-      "github_repo": "un314/agent-skills-vault",
-      "github_path": "skills/ui-micro-interactions",
-      "fetch_command": "py \"D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_vault.py\" mount ui-micro-interactions"
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "design-vault/systems/ui-micro-interactions",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/systems/ui-micro-interactions"
     },
     {
       "dir": "ui-ux-pro-max",

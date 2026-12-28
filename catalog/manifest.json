@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:16:27+08:00",
+  "generatedAt": "2026-12-29T01:24:20+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2614,16 +2614,16 @@
     },
     {
       "name": "xiaxia-motion-library",
-      "dir": "D:\\工作区文件\\开源工具库\\xiaxia-motion-library",
+      "dir": "cloud:un314/xiaxia-motion-library",
       "upstream": "xiaxia-motion/xiaxia-motion-library",
-      "fork": "",
+      "fork": "un314/xiaxia-motion-library",
       "commit": "",
       "type": "web",
       "desc": "MIT 开源交互动效源码展馆（38 期主题 / 362 组独立动效 / 265 组真实交互 HTML 源码与提示词，按钮/开关/滑块/导航/加载/计数等 UI 动效直接参考）",
-      "run": "直接按 catalog.json 或 notes/note-*.md 查找组件源码并打开 index.html 离线预览",
+      "run": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/xiaxia-motion-library -Path source/<组件目录>",
       "cat": "UI与动效",
-      "local": "已就位",
-      "storage": "workspace_tool"
+      "local": "云端按需拉取（本地已释放130.87MB）",
+      "storage": "github_cloud"
     },
     {
       "name": "magic-scraper",

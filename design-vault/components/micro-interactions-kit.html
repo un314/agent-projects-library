@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Micro-Interactions Kit · 五类物理微交互参考源码</title>
+<style>
+  :root {
+    --bg: #F4F3EE;
+    --surface: #FFFFFF;
+    --subtle: #EAE8E0;
+    --ink: #151514;
+    --muted: #62605A;
+    --border: rgba(21, 21, 20, 0.12);
+    --accent: #E85D04;
+    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px; background: var(--bg); color: var(--ink);
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+  .panel h2 { margin: 0; font-size: 14px; font-weight: 600; display: flex; justify-content: space-between; align-items: baseline; }
+  .panel code { font-size: 11px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  /* 1. Spring Press (0.89x compress, +12% overshoot via cubic-bezier(.34,1.56,.64,1)) */
+  .spring-btn {
+    align-self: flex-start;
+    height: 40px; padding: 0 20px; border: 0; border-radius: 8px;
+    background: var(--ink); color: var(--surface);
+    font: inherit; font-weight: 500; cursor: pointer;
+    transition: transform 240ms var(--ease-spring);
+  }
+  .spring-btn:active { transform: scale(0.89); transition-duration: 90ms; }
+  .spring-btn.pop { animation: springPop 260ms var(--ease-spring); }
+  @keyframes springPop {
+    0% { transform: scale(0.89); }
+    60% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+  }
+
+  /* 2. Squash & Stretch Segmented Control (animates width, never scaleX) */
+  .seg-track {
+    position: relative; display: grid; grid-template-columns: repeat(3, 1fr);
+    padding: 4px; border-radius: 10px; background: var(--subtle);
+    border: 1px solid var(--border);
+  }
+  .seg-thumb {
+    position: absolute; top: 4px; bottom: 4px; left: 4px;
+    border-radius: 7px; background: var(--surface);
+    border: 1px solid var(--border);
+    transition: left 240ms var(--ease-spring), width 240ms var(--ease-spring);
+  }
+  .seg-btn {
+    position: relative; z-index: 1; height: 32px; border: 0;
+    background: transparent; color: var(--muted); font: inherit; font-weight: 500; cursor: pointer;
+  }
+  .seg-btn[aria-selected="true"] { color: var(--ink); }
+
+  /* 3. Draw & Morph SVG (ring 0->50%, tick 50->82%) */
+  .draw-wrap { display: flex; align-items: center; gap: 14px; }
+  .draw-btn {
+    width: 48px; height: 48px; padding: 0; border: 0; background: transparent; cursor: pointer;
+  }
+  .draw-ring, .draw-tick {
+    fill: none; stroke: var(--accent); stroke-width: 2.2;
+    stroke-linecap: round; stroke-linejoin: round;
+  }
+  .draw-wrap.done .draw-ring { transition: stroke-dashoffset 280ms cubic-bezier(0.2, 0, 0, 1) 0ms; stroke-dashoffset: 0 !important; }
+  .draw-wrap.done .draw-tick { transition: stroke-dashoffset 180ms cubic-bezier(0.2, 0, 0, 1) 240ms; stroke-dashoffset: 0 !important; }
+
+  /* 4. Unified Curve Slider (track = thumb = value share single progress state) */
+  .slider-row { display: flex; align-items: center; gap: 14px; }
+  .slider-track {
+    position: relative; flex: 1; height: 8px; border-radius: 99px;
+    background: var(--subtle); cursor: pointer; touch-action: none;
+  }
+  .slider-fill {
+    position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--ink);
+  }
+  .slider-thumb {
+    position: absolute; top: 50%; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--surface); border: 2px solid var(--ink);
+    transform: translate(-50%, -50%);
+  }
+  .slider-track.snap .slider-fill,
+  .slider-track.snap .slider-thumb {
+    transition: width 220ms cubic-bezier(0.2, 0, 0, 1), left 220ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  .slider-val { width: 42px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+  /* 5. Tabular Settle KPI (easeOutCubic + tabular-nums) */
+  .kpi-num {
+    font-size: 32px; font-weight: 600; letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums; min-width: 8ch;
+  }
+  .mini-row { display: flex; gap: 8px; }
+  .mini-btn {
+    height: 30px; padding: 0 10px; border-radius: 6px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+    font: inherit; font-size: 12px; cursor: pointer;
+  }
+  .mini-btn:hover { background: var(--subtle); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- 1. Spring -->
+  <section class="panel">
+    <h2><span>1. 按压回弹 Spring</span><code>0.89x / +12%</code></h2>
+    <button class="spring-btn" id="springBtn" type="button">按住并松开</button>
+  </section>
+
+  <!-- 2. Squash & Stretch -->
+  <section class="panel">
+    <h2><span>2. 弹性开关 Squash &amp; Stretch</span><code>width: 100→164→100%</code></h2>
+    <div class="seg-track" id="segTrack" role="tablist">
+      <div class="seg-thumb" id="segThumb"></div>
+      <button class="seg-btn" role="tab" aria-selected="true" data-idx="0">日</button>
+      <button class="seg-btn" role="tab" aria-selected="false" data-idx="1">周</button>
+      <button class="seg-btn" role="tab" aria-selected="false" data-idx="2">月</button>
+    </div>
+  </section>
+
+  <!-- 3. Draw & Morph -->
+  <section class="panel">
+    <h2><span>3. 描边接力 Draw &amp; Morph</span><code>ring 0-50% · tick 50-82%</code></h2>
+    <div class="draw-wrap" id="drawWrap">
+      <button class="draw-btn" id="drawBtn" type="button" aria-label="触发描边对勾动画">
+        <svg viewBox="0 0 48 48" width="48" height="48">
+          <circle cx="24" cy="24" r="20" fill="none" stroke="rgba(21,21,20,0.12)" stroke-width="2"/>
+          <circle class="draw-ring" id="drawRing" cx="24" cy="24" r="20" transform="rotate(-90 24 24)"/>
+          <path class="draw-tick" id="drawTick" d="M15.5 24.5 21.5 30.5 33 18.5"/>
+        </svg>
+      </button>
+      <span id="drawStatus" style="color:var(--muted);font-size:13px">点击圆环触发两段描边</span>
+    </div>
+  </section>
+
+  <!-- 4. Unified Curve -->
+  <section class="panel">
+    <h2><span>4. 同频滑块 Unified Curve</span><code>track = thumb = value</code></h2>
+    <div class="slider-row">
+      <div class="slider-track" id="sliderTrack" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="64">
+        <div class="slider-fill" id="sliderFill"></div>
+        <div class="slider-thumb" id="sliderThumb"></div>
+      </div>
+      <span class="slider-val" id="sliderVal">64%</span>
+    </div>
+  </section>
+
+  <!-- 5. Tabular Settle -->
+  <section class="panel">
+    <h2><span>5. 缓停数字 Tabular Settle</span><code>easeOutCubic · tabular-nums</code></h2>
+    <div class="kpi-num" id="kpiNum">12,480</div>
+    <div class="mini-row">
+      <button class="mini-btn" type="button" data-target="12480">12,480</button>
+      <button class="mini-btn" type="button" data-target="89650">89,650</button>
+      <button class="mini-btn" type="button" data-target="245910">245,910</button>
+    </div>
+  </section>
+</div>
+<script>
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 1. Spring button pop on release
+  const springBtn = document.getElementById('springBtn');
+  springBtn.addEventListener('pointerup', () => {
+    if (reduced) return;
+    springBtn.classList.remove('pop');
+    void springBtn.offsetWidth;
+    springBtn.classList.add('pop');
+  });
+
+  // 2. Squash & Stretch via true width change (never scaleX)
+  const segTrack = document.getElementById('segTrack');
+  const segThumb = document.getElementById('segThumb');
+  const segBtns = [...segTrack.querySelectorAll('.seg-btn')];
+  let curIdx = 0, stretchTimer = null;
+  function placeThumb(idx, animate) {
+    const target = segBtns[idx];
+    const baseW = target.offsetWidth;
+    const baseL = target.offsetLeft;
+    if (!animate || reduced || idx === curIdx) {
+      segThumb.style.left = baseL + 'px';
+      segThumb.style.width = baseW + 'px';
+      curIdx = idx;
+      return;
+    }
+    clearTimeout(stretchTimer);
+    const prev = segBtns[curIdx];
+    const stretchW = Math.round(baseW * 1.64);
+    const goingRight = idx > curIdx;
+    const midLeft = goingRight ? prev.offsetLeft : Math.max(4, baseL);
+    segThumb.style.left = midLeft + 'px';
+    segThumb.style.width = Math.min(stretchW, segTrack.clientWidth - 8 - midLeft) + 'px';
+    stretchTimer = setTimeout(() => {
+      segThumb.style.left = baseL + 'px';
+      segThumb.style.width = baseW + 'px';
+    }, 95);
+    curIdx = idx;
+  }
+  placeThumb(0, false);
+  addEventListener('resize', () => placeThumb(curIdx, false));
+  segBtns.forEach((b, i) => b.addEventListener('click', () => {
+    segBtns.forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    placeThumb(i, true);
+  }));
+
+  // 3. Draw & Morph SVG
+  const drawWrap = document.getElementById('drawWrap');
+  const drawRing = document.getElementById('drawRing');
+  const drawTick = document.getElementById('drawTick');
+  const drawStatus = document.getElementById('drawStatus');
+  const rLen = drawRing.getTotalLength(), tLen = drawTick.getTotalLength();
+  function resetDraw() {
+    drawWrap.classList.remove('done');
+    drawRing.style.strokeDasharray = rLen; drawRing.style.strokeDashoffset = rLen;
+    drawTick.style.strokeDasharray = tLen; drawTick.style.strokeDashoffset = tLen;
+    drawStatus.textContent = '点击圆环触发两段描边';
+  }
+  resetDraw();
+  document.getElementById('drawBtn').addEventListener('click', () => {
+    if (drawWrap.classList.contains('done')) { resetDraw(); return; }
+    void drawRing.getBoundingClientRect();
+    drawWrap.classList.add('done');
+    drawStatus.textContent = '已完成（再次点击重置）';
+  });
+
+  // 4. Unified Curve Slider (single progress p drives track, thumb & numeric label)
+  const sTrack = document.getElementById('sliderTrack');
+  const sFill = document.getElementById('sliderFill');
+  const sThumb = document.getElementById('sliderThumb');
+  const sVal = document.getElementById('sliderVal');
+  let progress = 0.64, dragging = false;
+  function renderSlider(p, snap) {
+    progress = Math.max(0, Math.min(1, p));
+    sTrack.classList.toggle('snap', Boolean(snap && !reduced));
+    const pct = (progress * 100).toFixed(0);
+    sFill.style.width = pct + '%';
+    sThumb.style.left = pct + '%';
+    sVal.textContent = pct + '%';
+    sTrack.setAttribute('aria-valuenow', pct);
+  }
+  renderSlider(progress, false);
+  function ratioFromEvent(e) {
+    const r = sTrack.getBoundingClientRect();
+    return (e.clientX - r.left) / r.width;
+  }
+  sTrack.addEventListener('pointerdown', (e) => {
+    dragging = true; sTrack.setPointerCapture(e.pointerId);
+    renderSlider(ratioFromEvent(e), false);
+  });
+  sTrack.addEventListener('pointermove', (e) => { if (dragging) renderSlider(ratioFromEvent(e), false); });
+  sTrack.addEventListener('pointerup', (e) => {
+    if (!dragging) return;
+    dragging = false;
+    const snapped = Math.round(ratioFromEvent(e) * 10) / 10;
+    renderSlider(snapped, true);
+  });
+
+  // 5. Tabular Settle KPI (easeOutCubic)
+  const kpiNum = document.getElementById('kpiNum');
+  let curKpi = 12480, rafId = 0;
+  function settleTo(target) {
+    cancelAnimationFrame(rafId);
+    if (reduced) { curKpi = target; kpiNum.textContent = target.toLocaleString('en-US'); return; }
+    const start = curKpi, t0 = performance.now(), dur = 560;
+    function frame(now) {
+      const t = Math.min(1, (now - t0) / dur);
+      const eased = 1 - Math.pow(1 - t, 3); // easeOutCubic
+      const v = Math.round(start + (target - start) * eased);
+      kpiNum.textContent = v.toLocaleString('en-US');
+      if (t < 1) rafId = requestAnimationFrame(frame); else curKpi = target;
+    }
+    rafId = requestAnimationFrame(frame);
+  }
+  document.querySelectorAll('[data-target]').forEach((b) => {
+    b.addEventListener('click', () => settleTo(Number(b.dataset.target)));
+  });
+</script>
+</body>
+</html>

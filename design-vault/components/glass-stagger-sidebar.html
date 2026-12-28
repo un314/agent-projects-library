@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Glass Stagger Sidebar · 玻璃拟态错峰多态侧边栏</title>
+<style>
+  :root {
+    --canvas: #EAE7DF;
+    --canvas-accent: #DDD7C9;
+    --ink: #1A1918;
+    --ink-muted: #5F5C56;
+    --glass-bg: rgba(252, 251, 248, 0.72);
+    --glass-border: rgba(26, 25, 24, 0.12);
+    --item-hover: rgba(26, 25, 24, 0.06);
+    --accent: #C83E2B;
+    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  [data-theme="dark"] {
+    --canvas: #101216;
+    --canvas-accent: #181C23;
+    --ink: #F2F3F5;
+    --ink-muted: #939AA8;
+    --glass-bg: rgba(22, 25, 32, 0.62);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --item-hover: rgba(255, 255, 255, 0.08);
+    --accent: #E2E8F0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--ink);
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif;
+    background:
+      radial-gradient(circle at 18% 22%, var(--canvas-accent) 0%, transparent 48%),
+      linear-gradient(135deg, var(--canvas) 0%, var(--canvas-accent) 100%);
+    transition: background 280ms ease, color 220ms ease;
+    padding: 28px;
+  }
+
+  /* Subtle background editorial grid so glass refraction is legible without neon noise */
+  .stage {
+    position: relative;
+    min-height: calc(100vh - 56px);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 24px;
+    background-image: linear-gradient(to right, var(--glass-border) 1px, transparent 1px),
+                      linear-gradient(to bottom, var(--glass-border) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .trigger {
+    display: inline-flex; align-items: center; gap: 8px;
+    height: 38px; padding: 0 14px; border-radius: 8px;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    color: var(--ink); font: inherit; font-weight: 500; cursor: pointer;
+    transition: transform 200ms var(--ease-spring), background 180ms ease;
+  }
+  .trigger:active { transform: scale(0.90); }
+
+  .glass-sidebar {
+    position: fixed;
+    top: 24px; left: 24px; bottom: 24px;
+    width: 268px;
+    display: flex; flex-direction: column;
+    padding: 16px;
+    border-radius: 14px;
+    border: 1px solid var(--glass-border);
+    background: var(--glass-bg);
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    transform-origin: 24px 24px;
+    opacity: 0;
+    transform: scale(0.90) translateY(-6px);
+    pointer-events: none;
+    transition:
+      opacity 220ms ease,
+      transform 320ms var(--ease-spring),
+      background 260ms ease,
+      border-color 260ms ease;
+    z-index: 50;
+  }
+  .glass-sidebar[data-open="true"] {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    pointer-events: auto;
+  }
+  .glass-sidebar.theme-pulse {
+    transform: scale(0.985);
+    opacity: 0.90;
+  }
+
+  .panel-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 4px 6px 14px; border-bottom: 1px solid var(--glass-border);
+  }
+  .panel-title { font-weight: 600; letter-spacing: -0.02em; }
+  .icon-btn {
+    width: 30px; height: 30px; border-radius: 6px; border: 0;
+    background: transparent; color: var(--ink-muted); cursor: pointer;
+    display: grid; place-items: center;
+  }
+  .icon-btn:hover { background: var(--item-hover); color: var(--ink); }
+
+  .stagger-list {
+    list-style: none; margin: 14px 0 auto; padding: 0;
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .stagger-list li {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 220ms ease, transform 280ms var(--ease-spring);
+    transition-delay: 0ms;
+  }
+  .glass-sidebar[data-open="true"] .stagger-list li {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: calc(var(--i) * 32ms);
+  }
+  .stagger-list button {
+    display: flex; align-items: center; justify-content: space-between;
+    width: 100%; height: 38px; padding: 0 10px;
+    border: 0; border-radius: 8px; background: transparent;
+    color: var(--ink); font: inherit; cursor: pointer; text-align: left;
+  }
+  .stagger-list button:hover { background: var(--item-hover); }
+  .stagger-list small { color: var(--ink-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+
+  .panel-foot {
+    padding-top: 12px; border-top: 1px solid var(--glass-border);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .mode-switch {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 10px; border-radius: 8px;
+    border: 1px solid var(--glass-border); background: transparent;
+    color: var(--ink); font: inherit; font-size: 13px; cursor: pointer;
+    transition: transform 200ms var(--ease-spring), background 160ms ease;
+  }
+  .mode-switch:hover { background: var(--item-hover); }
+  .mode-switch:active { transform: scale(0.92); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0.01ms !important; transition-delay: 0ms !important; }
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <button class="trigger" id="openBtn" aria-expanded="false" aria-controls="glassPanel">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg>
+    <span>展开玻璃侧栏</span>
+  </button>
+
+  <aside class="glass-sidebar" id="glassPanel" data-open="true" aria-label="玻璃拟态导航">
+    <div class="panel-head">
+      <span class="panel-title">Design Vault</span>
+      <button class="icon-btn" id="closeBtn" aria-label="收起侧栏">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <ul class="stagger-list">
+      <li style="--i:0"><button type="button"><span>视觉总纲</span><small>01</small></button></li>
+      <li style="--i:1"><button type="button"><span>栅格与断点</span><small>02</small></button></li>
+      <li style="--i:2"><button type="button"><span>微交互曲线</span><small>03</small></button></li>
+      <li style="--i:3"><button type="button"><span>平面卡片系统</span><small>04</small></button></li>
+      <li style="--i:4"><button type="button"><span>动效源码展馆</span><small>05</small></button></li>
+    </ul>
+
+    <div class="panel-foot">
+      <span style="font-size:12px;color:var(--ink-muted)">界面模式</span>
+      <button class="mode-switch" id="modeSwitch" type="button" aria-pressed="false">夜间模式</button>
+    </div>
+  </aside>
+</div>
+<script>
+  const openBtn = document.getElementById('openBtn');
+  const closeBtn = document.getElementById('closeBtn');
+  const panel = document.getElementById('glassPanel');
+  const modeSwitch = document.getElementById('modeSwitch');
+
+  function openFrom(e) {
+    const r = e.currentTarget.getBoundingClientRect();
+    panel.style.transformOrigin = `${Math.max(12, r.left - 24)}px ${Math.max(12, r.top - 24)}px`;
+    panel.dataset.open = 'true';
+    openBtn.setAttribute('aria-expanded', 'true');
+  }
+  openBtn.addEventListener('click', openFrom);
+  closeBtn.addEventListener('click', () => {
+    panel.dataset.open = 'false';
+    openBtn.setAttribute('aria-expanded', 'false');
+  });
+
+  modeSwitch.addEventListener('click', () => {
+    const root = document.documentElement;
+    const toDark = root.dataset.theme !== 'dark';
+    panel.classList.add('theme-pulse');
+    requestAnimationFrame(() => {
+      root.dataset.theme = toDark ? 'dark' : 'light';
+      modeSwitch.textContent = toDark ? '日间模式' : '夜间模式';
+      modeSwitch.setAttribute('aria-pressed', String(toDark));
+      setTimeout(() => panel.classList.remove('theme-pulse'), 140);
+    });
+  });
+</script>
+</body>
+</html>

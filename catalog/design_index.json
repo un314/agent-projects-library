@@ -1,0 +1,111 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-29T01:24:20+08:00",
+  "hub_repo": "un314/agent-projects-library",
+  "hub_root": "design-vault",
+  "policy": "云端专库集中托管、本地稀疏收拢零囤积；拉取单模块用 fetch-skill.ps1，新效果图好代码写完推入 design-vault/components/ 后收拢本地。",
+  "hub_assets": [
+    {
+      "id": "design-aesthetic-vault",
+      "category": "总纲与风格基因",
+      "path": "design-vault/aesthetic-hub",
+      "summary": "反塑料味底线 + S01-S07 跨场景风格预设卡 + PPT/UI/平面/视频四大顶级参考源导航",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/aesthetic-hub"
+    },
+    {
+      "id": "design-system-layouts",
+      "category": "UI布局与栅格",
+      "path": "design-vault/systems/design-system-layouts",
+      "summary": "6 大官方设计系统（Apple HIG/M3/Fluent 2/Carbon/Atlassian/Ant Design）栅格、断点、间距与触控热区数值规范",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/systems/design-system-layouts"
+    },
+    {
+      "id": "ui-micro-interactions",
+      "category": "UI微交互与动效规范",
+      "path": "design-vault/systems/ui-micro-interactions",
+      "summary": "5 类物理微交互定量曲线（Spring/Squash&Stretch/Draw&Morph/Unified Curve/Tabular Settle）与折叠/玻璃拟态侧边栏规范",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/systems/ui-micro-interactions"
+    },
+    {
+      "id": "card-design",
+      "category": "平面美术与社媒卡片",
+      "path": "design-vault/systems/card-design",
+      "license": "Apache-2.0 (ZJU-REAL/Easel)",
+      "summary": "9 套中文平面风格、色板 hex、中文字体层级、满画幅法则、4 类画幅规格与 card_audit.py PNG 死空白质检脚本",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/systems/card-design"
+    }
+  ],
+  "components": [
+    {
+      "id": "collapsible-icon-rail-sidebar",
+      "category": "企业控制台导航骨架",
+      "path": "design-vault/components/collapsible-icon-rail-sidebar.html",
+      "tags": [
+        "sidebar",
+        "console",
+        "icon-rail",
+        "tooltip",
+        "dark-mode",
+        "responsive-drawer"
+      ],
+      "summary": "桌面级可折叠窄图标轨侧边栏（240px↔64px）+ 顶栏面包屑 + 左下角账号菜单 + 暗亮双主题 + 窄屏抽屉 + 无障碍降级",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/components"
+    },
+    {
+      "id": "glass-stagger-sidebar",
+      "category": "玻璃拟态多态侧边栏",
+      "path": "design-vault/components/glass-stagger-sidebar.html",
+      "tags": [
+        "glassmorphism",
+        "sidebar",
+        "spring",
+        "stagger",
+        "dark-mode"
+      ],
+      "summary": "克制玻璃拟态侧边栏：触发源弹性展开、列表项 32ms 错峰入场、夜间模式透明度与微缩放联动",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/components"
+    },
+    {
+      "id": "micro-interactions-kit",
+      "category": "微交互物理组件集",
+      "path": "design-vault/components/micro-interactions-kit.html",
+      "tags": [
+        "spring",
+        "squash-stretch",
+        "svg-draw",
+        "slider",
+        "tabular-nums"
+      ],
+      "summary": "5 合 1 可直接拆出复用的物理级微交互源码：Spring 按压、改 width 弹性开关、SVG 描边接力、同频滑块、easeOutCubic 缓停数字",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/components"
+    }
+  ],
+  "external_cloud_galleries": [
+    {
+      "id": "xiaxia-motion-library",
+      "repo": "un314/xiaxia-motion-library",
+      "upstream": "xiaxia-motion/xiaxia-motion-library",
+      "license": "MIT",
+      "catalog_path": "design-vault/references/xiaxia-motion-catalog.md",
+      "summary": "38 期主题 / 362 组独立交互动效 HTML 源码与提示词（云端 Fork 备份，本地 0 占用）",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/xiaxia-motion-library -Path source/<组件目录>"
+    }
+  ],
+  "companion_cloud_skills": [
+    "ui-ux-pro-max",
+    "gemini-frontend-design",
+    "modern-web-guidance",
+    "impeccable",
+    "shadcn",
+    "figma",
+    "banner-design",
+    "frontend-slides",
+    "theme-factory",
+    "brand-guidelines",
+    "algorithmic-art",
+    "diagram-design",
+    "video-reference",
+    "blender-anything",
+    "blender-photo-replica"
+  ]
+}

@@ -1,10 +1,25 @@
 {
-  "version": "1.0",
-  "generatedAt": "2026-12-29T01:24:20+08:00",
+  "version": "1.1",
+  "generatedAt": "2026-12-29T03:35:00+08:00",
   "hub_repo": "un314/agent-projects-library",
   "hub_root": "design-vault",
   "policy": "云端专库集中托管、本地稀疏收拢零囤积；拉取单模块用 fetch-skill.ps1，新效果图好代码写完推入 design-vault/components/ 后收拢本地。",
   "hub_assets": [
+    {
+      "id": "design-laws-master",
+      "category": "三大设计定律母本与审计闸门",
+      "path": "design-vault/laws",
+      "files": [
+        "design-vault/laws/SKILL.md",
+        "design-vault/laws/01-ui-interface-laws.md",
+        "design-vault/laws/02-ux-interaction-laws.md",
+        "design-vault/laws/03-art-composition-style-laws.md",
+        "design-vault/laws/04-pre-ship-design-audit.md",
+        "design-vault/laws/upstream-repos-catalog.md"
+      ],
+      "summary": "融合 16 个实测核验开源仓库与经典 HCI 标准的第一顺位底层定律库：UI 工程 17 类/CJK/OKLCH/Radix 12 步色阶/WCAG 与 APCA 阈值/Tufte/Rams、30 条 Laws of UX 与动效频率门禁及 7 大 AI-Slop 红线、350 版式构图 8×33 图鉴与 14 大风格流派、二元交付审计闸门、134 品牌与 67 风格外部索引",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path design-vault/laws"
+    },
     {
       "id": "design-aesthetic-vault",
       "category": "总纲与风格基因",

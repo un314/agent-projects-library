@@ -8,6 +8,7 @@
 
 | 目录 | 定位 | 核心内容 |
 | --- | --- | --- |
+| `laws/` | **三大设计定律总库（第一顺位必过）** | `SKILL.md` 总控 + `01` UI 工程/CJK/色彩对比度 + `02` 30 条 Laws of UX/动效门禁/AI-Slop 红线 + `03` 350 版式构图与 14 大风格流派 + `04` 交付前二元审计闸门 + `upstream-repos-catalog.md` |
 | `aesthetic-hub/` | 视觉与美学总纲 | 反塑料味铁律、`S01–S07` 风格预设卡、四大顶级参考源导航与全站路由 |
 | `systems/design-system-layouts/` | UI 静态布局规范 | Apple HIG / M3 / Fluent 2 / Carbon / Atlassian / Ant Design 栅格、断点、间距与触控热区 |
 | `systems/ui-micro-interactions/` | UI 微交互定量规范 | 5 类物理缓动/SVG 接力参数、可折叠窄轨与玻璃拟态侧边栏状态联动、无障碍降级 |
@@ -19,6 +20,7 @@
 
 ```powershell
 # 按需拉取单个设计规范或组件目录到 %TEMP%\trae-on-demand
+powershell -ExecutionPolicy Bypass -File "D:\github专用仓库\plugin-vault\scripts\fetch-skill.ps1" -Repo un314/agent-projects-library -Path design-vault/laws
 powershell -ExecutionPolicy Bypass -File "D:\github专用仓库\plugin-vault\scripts\fetch-skill.ps1" -Repo un314/agent-projects-library -Path design-vault/components
 powershell -ExecutionPolicy Bypass -File "D:\github专用仓库\plugin-vault\scripts\fetch-skill.ps1" -Repo un314/agent-projects-library -Path design-vault/systems/card-design
 

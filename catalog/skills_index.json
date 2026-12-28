@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:05:17+08:00",
+  "generatedAt": "2026-12-29T01:16:27+08:00",
   "repo": "un314/agent-projects-library",
-  "count": 71,
+  "count": 72,
   "skills": [
     {
       "dir": "acctedu-budget-assistant",
@@ -109,6 +109,14 @@
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/brand-guidelines"
     },
     {
+      "dir": "card-design",
+      "name": "card-design",
+      "description": "社媒卡片、竖版海报、信息图与封面视觉美术设计系统（9 套中文命名风格、配色 hex、中文字体层级、满画幅布局法则与 PNG 死空白自动质检脚本）。 Use when 生成或优化小红书知识卡、1080×1920 竖版营销海报、16:9 横版金句/数据卡、对比图、封面排版配色，或排查平面视觉死空白与 AI 廉价感。 Do not use for 交互式 Web 应用布局栅格（改用 design-system-layouts）或控件微交互动效（改用 ui-micro-interactions）。",
+      "github_repo": "un314/agent-skills-vault",
+      "github_path": "skills/card-design",
+      "fetch_command": "py \"D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_vault.py\" mount card-design"
+    },
+    {
       "dir": "cet4-sprint",
       "name": "cet4-sprint",
       "description": "This skill should be used when the user is preparing for the CET-4 (英语四级) exam and wants a daily, context-based English study session. It builds vocabulary through themed sentences and short passages (not rote memorization) and runs a daily \"日课\" covering themed vocabulary (with IPA + Chinese), a listening read-aloud passage, a graded reading passage with questions, a writing/translation micro-task, and an English conversation with correction. Always include Chinese translations for all English content. Trigger on mentions of CET-4, 英语四级, 四级冲刺, daily English study, or a request for a study day/lesson.",
@@ -151,10 +159,10 @@
     {
       "dir": "design-aesthetic-vault",
       "name": "design-aesthetic-vault",
-      "description": "视觉与美学设计总入口与反塑料味风格基因库。覆盖 PPT 演示、UI/图标、平面/美术设计、视频关键帧/分镜四大场景。强制“先查库/先搜顶级标杆参考 → 抽离配色网格与材质锚点 → 去塑料味重组产出 → 新发现沉淀入库”，严禁凭空硬设计产出 AI 塑料味。",
-      "github_repo": "un314/agent-projects-library",
+      "description": "全站 UI 设计、微交互动效、平面美术、PPT 与视频分镜视觉总入口与反塑料味风格基因库。 Use when 启动任何 UI 界面、交互动效、平面海报、社媒卡片、图标、PPT 演示或视频关键帧/分镜设计任务前，用于检索全站既有设计资产、锁定去塑料味风格预设与顶级参考源。 Do not use for 纯后端逻辑、数据脚本、纯文本写作或无视觉呈现需求的技术任务。",
+      "github_repo": "un314/agent-skills-vault",
       "github_path": "skills/design-aesthetic-vault",
-      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/design-aesthetic-vault"
+      "fetch_command": "py \"D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_vault.py\" mount design-aesthetic-vault"
     },
     {
       "dir": "design-system-layouts",

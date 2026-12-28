@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T15:10:00+08:00",
+  "generatedAt": "2026-12-29T01:16:27+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2611,6 +2611,32 @@
       "cat": "工具",
       "local": "按需拉取",
       "storage": "on-demand"
+    },
+    {
+      "name": "xiaxia-motion-library",
+      "dir": "D:\\工作区文件\\开源工具库\\xiaxia-motion-library",
+      "upstream": "xiaxia-motion/xiaxia-motion-library",
+      "fork": "",
+      "commit": "",
+      "type": "web",
+      "desc": "MIT 开源交互动效源码展馆（38 期主题 / 362 组独立动效 / 265 组真实交互 HTML 源码与提示词，按钮/开关/滑块/导航/加载/计数等 UI 动效直接参考）",
+      "run": "直接按 catalog.json 或 notes/note-*.md 查找组件源码并打开 index.html 离线预览",
+      "cat": "UI与动效",
+      "local": "已就位",
+      "storage": "workspace_tool"
+    },
+    {
+      "name": "magic-scraper",
+      "dir": "D:\\工作区文件\\开源工具库\\magic-scraper",
+      "upstream": "Abomination81/magic-scraper",
+      "fork": "",
+      "commit": "8206d57",
+      "type": "python",
+      "desc": "MIT 开源本地结构化网页/API/文档提取器与 7 工具 Compact MCP Server（字段级溯源、SHA-256 证据校验和、断点续传；已禁验证码弹窗并修复 Windows 校验兼容）",
+      "run": "D:\\工作区文件\\开源工具库\\magic-scraper\\.venv\\Scripts\\magic-scraper-mcp.exe --compact",
+      "cat": "数据采集与MCP",
+      "local": "已就位",
+      "storage": "workspace_tool"
     }
   ]
 }

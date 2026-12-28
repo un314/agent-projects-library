@@ -1,0 +1,18 @@
+{
+  "name": "rakha-studio-os",
+  "version": "2.1.0",
+  "description": "Global Antigravity & Codex workflow OS: brief locking, sandbox-first visual previews, objective token telemetry hooks, workstream room splitting, 1-click auto-spawn handoffs, and multi-PC Remote Studio Bridge.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khallure/rakha-studio-os.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node ./tests/test-studio-hooks.mjs",
+    "check": "node --check ./scripts/studio-hooks.mjs && node --check ./scripts/spawn-handoff.mjs && node --check ./tests/test-studio-hooks.mjs"
+  }
+}

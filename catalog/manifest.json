@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T11:25:00+08:00",
+  "generatedAt": "2026-12-28T15:10:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2596,6 +2596,19 @@
       "desc": "72.9M 参数极小推理模型与完整训练管线（Apache-2.0，299★，仅 3.1MB）：含 Block AttnRes 架构、NorMuon 优化器及 SAPO/GRPO 强化学习实现，创下 <100M 参数数学/科学推理 SOTA",
       "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo CyberTofue/Superintelligence-1",
       "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "Rainform",
+      "dir": "Rainform",
+      "upstream": "afterimage-lab/Rainform",
+      "fork": null,
+      "commit": null,
+      "type": "node",
+      "desc": "Rainform / 数据成雨 — 基于 Three.js 的交互式 WebGL 降雨数据可视化项目",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo afterimage-lab/Rainform",
+      "cat": "工具",
       "local": "按需拉取",
       "storage": "on-demand"
     }

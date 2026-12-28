@@ -1,0 +1,568 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-28T15:10:00+08:00",
+  "repo": "un314/agent-projects-library",
+  "count": 70,
+  "skills": [
+    {
+      "dir": "acctedu-budget-assistant",
+      "name": "acctedu-budget-assistant",
+      "description": "Fill acctedu budget and approval tables through the Smart Cloud Homework Assistant V3 bookmark. Use when the user says 已打开 or 接管, or asks to fill 预算 or 审批 tables. Do not use for unrelated spreadsheets.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/acctedu-budget-assistant",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/acctedu-budget-assistant"
+    },
+    {
+      "dir": "adb-android-tuning",
+      "name": "adb-android-tuning",
+      "description": "Two-stage non-root Android performance, thermal, battery, display, and storage tuning workflow over ADB with strict read-only audit first, single-line rollback commands, and automatic network revert.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/adb-android-tuning",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/adb-android-tuning"
+    },
+    {
+      "dir": "agency-agents",
+      "name": "agency-agents",
+      "description": "299 个专业角色代理（工程、设计、营销、财务、产品、研究、安全等 19 个部门）。当用户要求以某个专家身份工作，或需要特定领域专家介入时使用。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/agency-agents",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/agency-agents"
+    },
+    {
+      "dir": "agent-reach",
+      "name": "agent-reach",
+      "description": "只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；或说\"帮我搜/看看/读一下这个链接\"而自带网页搜索/读取不可用、失败或拿不到正文； 或要安装、加上/去掉某个平台、登录/退出、看状态、更新、卸载 Agent Reach。 不做：发帖、评论、点赞、私信等任何写操作；不替用户登录、不索要密码。 公开内容优先用 Agent 自带工具，Reach 补缺口。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/agent-reach",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/agent-reach"
+    },
+    {
+      "dir": "agile-pm-workflow",
+      "name": "agile-pm-workflow",
+      "description": "Guides novice PMs through a 7-step agile workflow: dialogue-based requirement gathering, drafting PRD skeleton, HTML prototype creation (via frontend-design), mermaid flowcharts, and final PRD with iframe slices.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/agile-pm-workflow",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/agile-pm-workflow"
+    },
+    {
+      "dir": "algorithmic-art",
+      "name": "algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/algorithmic-art",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/algorithmic-art"
+    },
+    {
+      "dir": "alipay-aipay",
+      "name": "alipay-aipay",
+      "description": "支付宝 AI 付接入 Skill。当用户选择完成 AI 按量付费、AI 网页应用收款、AI 移动应用收款三类支付宝收单产品的代码开发、产品开通或全流程同时完成两者时，使用此 Skill。 触发关键词：\"AI支付\"、\"接支付宝\"、\"一站式接支付宝\"、\"接个支付\"、\"开发支付\"、\"402收款\"、\"AI按量付费\"、\"AI网页应用收款\"、\"AI移动应用收款\"、\"按量付费\"、\"快捷收款\"、\"快捷收单\"、\"网站支付\"、\"APP 支付\"、\"产品开通\"、\"商家开通\"、\"签约入驻\"等。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/alipay-aipay",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/alipay-aipay"
+    },
+    {
+      "dir": "archify",
+      "name": "archify",
+      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/archify",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/archify"
+    },
+    {
+      "dir": "banner-design",
+      "name": "banner-design",
+      "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/banner-design",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/banner-design"
+    },
+    {
+      "dir": "blender-anything",
+      "name": "blender-anything",
+      "description": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a video or a set of overlapping photos of a place or thing and wants it in Blender, wants a 3D model, floor plan, digital twin or set \"from this video\", wants measurements taken from footage, or wants a render or CG element to line up with or be lit like a real clip, even if they never say \"reconstruct\" or \"camera solve\". Also use it to fix a Blender scene whose scale, camera match or lighting does not agree with its reference video, and whenever a LiDAR scan, point cloud, or RealityScan or Polycam model of a place comes into it.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/blender-anything",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/blender-anything"
+    },
+    {
+      "dir": "blender-photo-replica",
+      "name": "blender-photo-replica",
+      "description": "照着实物照片在 Blender 里一比一复刻真实存在的产品（车辆、机械、家电、数码、家具、工具、道具等硬表面物体）的建模流程，附带反推相机、照片叠图、悬空/穿插/漏空/分件检查、换进用户场景的脚本。只要用户要“复刻”“还原”“一比一”“照着照片/实物建模”，或者说模型“不像”“太简陋”“像橡皮泥”“有缝”“零件对不上”，或要多个代理分工建同一个模型，就用这个 skill，哪怕没提到照片或检查。Use whenever the user wants an accurate Blender model of a real, existing product from reference photos, wants an existing model to look closer to the real thing, or needs a many-part model split up, assembled and verified. 只管建模，不管动画、视频、角色和自由创作。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/blender-photo-replica",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/blender-photo-replica"
+    },
+    {
+      "dir": "brainstorming",
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/brainstorming",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/brainstorming"
+    },
+    {
+      "dir": "brand-guidelines",
+      "name": "brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/brand-guidelines",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/brand-guidelines"
+    },
+    {
+      "dir": "cet4-sprint",
+      "name": "cet4-sprint",
+      "description": "This skill should be used when the user is preparing for the CET-4 (英语四级) exam and wants a daily, context-based English study session. It builds vocabulary through themed sentences and short passages (not rote memorization) and runs a daily \"日课\" covering themed vocabulary (with IPA + Chinese), a listening read-aloud passage, a graded reading passage with questions, a writing/translation micro-task, and an English conversation with correction. Always include Chinese translations for all English content. Trigger on mentions of CET-4, 英语四级, 四级冲刺, daily English study, or a request for a study day/lesson.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/cet4-sprint",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/cet4-sprint"
+    },
+    {
+      "dir": "chrome-extensions",
+      "name": "chrome-extensions",
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/chrome-extensions",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/chrome-extensions"
+    },
+    {
+      "dir": "cutbridge",
+      "name": "cutbridge",
+      "description": "Bidirectional NLE timeline converter, Exact Rational Frame-Rate Conform Engine, Frame-Accurate Timeline Ripple Edit, Pre-Delivery Linter, Programmatic Transform/Concat/Batch pipeline, Fidelity Doctor, Media Relinker, ASS/SRT/VTT subtitle injector, Resolve Marker CSV tool, and cross-format visual `git diff` engine (`capcut`/`jianying`, DaVinci Resolve & Final Cut Pro `fcpxml` v1.10, Adobe Premiere Pro `xmeml` v4, OpenTimelineIO `.otio`, CMX 3600 `.edl`, `shot-manifest.json` v1.0, and SRT/VTT/ASS subtitles) with an 11-tool local stdio MCP server (`cutbridge mcp`). Use when converting CapCut/剪映 drafts to Resolve/Premiere/FCP, conforming frame rates across 23.976/24/25/29.97/30/50/59.94/60fps with zero A/V drift, performing timeline ripple insert/delete edits across tracks, linting timelines before delivery, reframing 16:9→9:16, concatenating or batch-converting timelines, injecting SRT/VTT/ASS subtitles, exporting/importing Resolve Marker CSVs, or running `git diff` across two video timelines.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/cutbridge",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/cutbridge"
+    },
+    {
+      "dir": "darwin-skill",
+      "name": "darwin-skill",
+      "description": "达尔文.skill (Darwin Skill 3.0): evolves and scores SKILL.md files. Use on: 优化skill, skill评分, skill打分, skill体检, 自动优化, 达尔文, darwin, optimize skill. Runs a skill against a bare-model baseline, blind-judges the real outputs, keeps only edits that measurably help and reverts the rest; 9-dim rubric, held-out tests, git rollback, human checkpoints.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/darwin-skill",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/darwin-skill"
+    },
+    {
+      "dir": "deep-research",
+      "name": "deep-research",
+      "description": "Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, analyze, and synthesize information. Use for broad surveys, multi-angle investigations, or exhaustive comparisons. Do not use for simple factual lookups.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/deep-research",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/deep-research"
+    },
+    {
+      "dir": "design-aesthetic-vault",
+      "name": "design-aesthetic-vault",
+      "description": "视觉与美学设计总入口与反塑料味风格基因库。覆盖 PPT 演示、UI/图标、平面/美术设计、视频关键帧/分镜四大场景。强制“先查库/先搜顶级标杆参考 → 抽离配色网格与材质锚点 → 去塑料味重组产出 → 新发现沉淀入库”，严禁凭空硬设计产出 AI 塑料味。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/design-aesthetic-vault",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/design-aesthetic-vault"
+    },
+    {
+      "dir": "design-system-layouts",
+      "name": "design-system-layouts",
+      "description": "基于 6 大官方设计系统（Apple HIG、Google Material Design 3、Microsoft Fluent 2、IBM Carbon、Atlassian Design System、Ant Design）的离线布局、栅格、间距、断点与触控热区数值规范参考技能。 触发场景：进行前端页面布局、栅格系统设计、间距 Token 选型、响应式断点规划、移动端触控热区校验、跨端自适应适配，或明确参考 Apple HIG / Material Design 3 / Fluent 2 / IBM Carbon / Atlassian / Ant Design 布局规范时触发。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/design-system-layouts",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/design-system-layouts"
+    },
+    {
+      "dir": "diagnosing-superpowers",
+      "name": "diagnosing-superpowers",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/diagnosing-superpowers",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/diagnosing-superpowers"
+    },
+    {
+      "dir": "diagram-design",
+      "name": "diagram-design",
+      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with interactive maps, .drawio/Mermaid/.excalidraw/PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/diagram-design",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/diagram-design"
+    },
+    {
+      "dir": "dispatching-parallel-agents",
+      "name": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/dispatching-parallel-agents",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/dispatching-parallel-agents"
+    },
+    {
+      "dir": "executing-plans",
+      "name": "executing-plans",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/executing-plans",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/executing-plans"
+    },
+    {
+      "dir": "ffmpeg-skill",
+      "name": "ffmpeg-skill",
+      "description": "Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks. Use whenever the user mentions a video or audio file (mp4, mov, wav, m4a), footage, captions, a reel or short, YouTube/TikTok delivery, LUFS or ffmpeg, even without saying \"edit\". Needs FFmpeg 6.1+ and Python 3.10+; stdlib only, no cloud.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/ffmpeg-skill",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/ffmpeg-skill"
+    },
+    {
+      "dir": "figma",
+      "name": "figma",
+      "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/figma",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/figma"
+    },
+    {
+      "dir": "finishing-a-development-branch",
+      "name": "finishing-a-development-branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/finishing-a-development-branch",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/finishing-a-development-branch"
+    },
+    {
+      "dir": "frontend-slides",
+      "name": "frontend-slides",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/frontend-slides",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/frontend-slides"
+    },
+    {
+      "dir": "gemini-frontend-design",
+      "name": "gemini-frontend-design",
+      "description": "Design and build polished websites and web apps tailored to the brief. Use when creating or redesigning web interfaces, covering layout, color, typography, custom imagery, and motion.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/gemini-frontend-design",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/gemini-frontend-design"
+    },
+    {
+      "dir": "gh-cli",
+      "name": "gh-cli",
+      "description": "GitHub CLI (gh) comprehensive reference for repositories, issues, pull requests, Actions, projects, releases, gists, codespaces, organizations, extensions, and all GitHub operations from the command line.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/gh-cli",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/gh-cli"
+    },
+    {
+      "dir": "git-commit",
+      "name": "git-commit",
+      "description": "Execute git commit with conventional commit message analysis, intelligent staging, and message generation. Use when user asks to commit changes, create a git commit, or mentions \"/commit\". Supports: (1) Auto-detecting type and scope from changes, (2) Generating conventional commit messages from diff, (3) Interactive commit with optional type/scope/description overrides, (4) Intelligent file staging for logical grouping",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/git-commit",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/git-commit"
+    },
+    {
+      "dir": "goutoujunshi",
+      "name": "goutoujunshi",
+      "description": "恋爱军师与情绪支持 skill。用于心动、暧昧、追求、聊天记录或截图分析、约会、关系确认、多人选择、冲突、冷淡、投入失衡、分手、复合、出轨、婚姻或家庭问题；也用于分析关系信号、设计主动推进或退出策略、润色可直接发送的话术，以及把冷读、自然流、Blueprint、Mystery 等经典社交体系转译成真实、互惠、可退出的沟通能力。支持分析ChatLab已有数据和经同意可撤销的长期关系档案，不负责导出聊天软件数据。首次使用时为用户及一个或多个目标对象建立包含 MBTI、主观综合评分和关系背景的档案。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/goutoujunshi",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/goutoujunshi"
+    },
+    {
+      "dir": "gzh-article-pipeline",
+      "name": "gzh-article-pipeline",
+      "description": "微信公众号全自动推文生产与发布流水线（包含高转化爆款选题规划准则、直接给定链接时的火柴人配图规划与AI原生中文生图、爆款工程学去AI味写作、经典橄榄手记内刊排版与草稿箱一键推送）。 当用户提供文章/项目链接、要求“写公众号推文”时，或要求“今天选个题”、“给几个选题”、“按爆款准则选题”时激活本 Skill。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/gzh-article-pipeline",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/gzh-article-pipeline"
+    },
+    {
+      "dir": "iga-pages",
+      "name": "iga-pages",
+      "description": "Deploy frontend, full-stack, and AI agent projects to IGA Pages. Use for deployments or IGA Pages development with Pages Functions, logs, @iga-pages/agent, or @iga-pages/blob. Do not use for unrelated backend work.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/iga-pages",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/iga-pages"
+    },
+    {
+      "dir": "impeccable",
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/impeccable",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/impeccable"
+    },
+    {
+      "dir": "kingdee-web-autofill",
+      "name": "kingdee-web-autofill",
+      "description": "金蝶 K3Cloud 与 E云考试平台网页表单自动填写。用于定位同名控件、F7 弹窗选行、三源回读、等待重试、幂等点击、iframe 协作和扩展排障。不用于金蝶 API 或 MCP 对接。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/kingdee-web-autofill",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/kingdee-web-autofill"
+    },
+    {
+      "dir": "knowledge-to-workflow",
+      "name": "knowledge-to-workflow",
+      "description": "将用户发来的技术视频、X/小红书推文、教程或方法论直接切入本机真实工作流，拒绝只写静态笔记存档。 Use when 用户发来视频链接、推文截图/文案、教程或方法论（如“看看这些”“把里面的玩法/提示词弄进来”“按这个视频升级一下”）， 需要跳过客套、对照本机现有工具链做差距审计，并直接落地为可运行脚本、活技能或规则改动。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/knowledge-to-workflow",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/knowledge-to-workflow"
+    },
+    {
+      "dir": "mcp-builder",
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/mcp-builder",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/mcp-builder"
+    },
+    {
+      "dir": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, view transitions, scroll-driven animations, parallax/reveals, forms, validation, autofill, accessibility, custom selects, scrollbars, CWV (LCP, INP, CLS), content-visibility, fetch priority, image optimization, security, passkeys, HTML sanitization, web components, dates/timezones, built-in AI, WebAssembly, standard HTML/CSS/DOM in frameworks, etc. DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/modern-web-guidance",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/modern-web-guidance"
+    },
+    {
+      "dir": "nano-banana-parallax",
+      "name": "nano-banana-parallax",
+      "description": "Builds scroll-driven 4K multi-plane 2.5D parallax storytelling websites using Gemini Nano Banana 3's native transparency and Playwright contrast QA. Use when creating an immersive scroll-driven 2.5D microsite or layered visual story.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/nano-banana-parallax",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/nano-banana-parallax"
+    },
+    {
+      "dir": "nano-code2video",
+      "name": "nano-code2video",
+      "description": "Use whenever asked to create, render, or generate a procedural video, animation, motion graphic, explainer, GLSL/WebGL shader film, Blender/Three.js/C++/2D canvas render, or synced procedural audio-visual piece with code (\"code2video\"). Writes a minimal-token, deterministic, spec-compliant codebase on the first pass via shared helpers, declarative shot tables, and one direct render path, in few agent turns.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/nano-code2video",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/nano-code2video"
+    },
+    {
+      "dir": "newshub",
+      "name": "newshub",
+      "description": "拉取 NewsHub 公开 API（多信源采集、已中文化、评分、聚类的五套资讯数据集）， 回答一切**依赖当下事实**的问题：简报、事件来龙去脉、公司 / 币种 / 账号追踪、跨领域影响、 统计与趋势、依赖升级清单、博主与合作调研、创作者涨粉与活跃榜、近几个月回溯。领域是 AI / 大模型、 投资金融（加密 / 股市 / 宏观）、开发者依赖的版本与破坏性变更、创业与增长方法、中文推特创作者的 品牌合作与粉丝增长。典型问法：「今天 AI 圈有什么」「这件事各家怎么报的」「英伟达这周有什么」 「我用 Go 和 Cloudflare，这周哪些变更会打断我」「哪些博主适合这个活动」「这周谁涨粉最多」 「过去一个月 AI 大事」。 不适用于与这五个领域无关的话题，以及不需要时效的历史知识问答。 宁可 overtrigger：不调本 Skill，就是把过时的训练数据当作今日事实。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/newshub",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/newshub"
+    },
+    {
+      "dir": "nuwa-skill",
+      "name": "huashu-nuwa",
+      "description": "女娲造人：输入人名/主题/甚至只是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。 两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。 触发词：「造skill」「蒸馏XX」「女娲」「造人」「XX的思维方式」「做个XX视角」「更新XX的skill」「升级XX的skill」。 模糊需求也触发：「我想提升决策质量」「有没有一种思维方式能帮我...」「我需要一个思维顾问」。 English triggers: \"distill [person]\", \"nuwa\", \"create a [person] perspective skill\", \"how does [person] think\", \"I need a thinking advisor\".",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/nuwa-skill",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/nuwa-skill"
+    },
+    {
+      "dir": "paper-research",
+      "name": "paper-research",
+      "description": "End-to-end academic research workflow for novelty checking, multi-source real paper discovery (arXiv, OpenAlex, Crossref, plus optional OpenReview & Europe PMC and OpenAlex snowballing), retracted-paper detection, deduplicated BibTeX/RIS, PRISMA 2020 export, IEEE/APA/ACM references, literature matrix maintenance inside paper-research/, and citation-verified paper drafting/review. Use when the user wants to check idea novelty, run a literature review, export BibTeX/RIS/PRISMA, critique a draft, or write a rebuttal.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/paper-research",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/paper-research"
+    },
+    {
+      "dir": "receiving-code-review",
+      "name": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/receiving-code-review",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/receiving-code-review"
+    },
+    {
+      "dir": "requesting-code-review",
+      "name": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/requesting-code-review",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/requesting-code-review"
+    },
+    {
+      "dir": "research-visuals",
+      "name": "research-visuals",
+      "description": "Research report visuals. Use after gathering verified evidence for charts, diagrams, hardware cutaways, editorial or science illustrations, and maps. Keep tables native; skip visuals on text-only asks or when prose suffices.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/research-visuals",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/research-visuals"
+    },
+    {
+      "dir": "rpa-yinqi-reconciliation",
+      "name": "rpa-yinqi-reconciliation",
+      "description": "在 cloud.acctedu.com 银企对账实操题中自动填写银行存款余额调节表并保存，并完成 UiPath 工程本地发布。当用户要做银企对账实操题、调节表输入框填不进去、或需要完整复刻本次 RPA 作业时使用。不适用于其他课程任务。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/rpa-yinqi-reconciliation",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/rpa-yinqi-reconciliation"
+    },
+    {
+      "dir": "scrapling-official",
+      "name": "scrapling-official",
+      "description": "Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API response capture, concurrent spiders, and adaptive parsing. Use when asked to scrape, crawl, or extract data from websites; web_fetch fails; the site has anti-bot protections; write Python code to scrape/crawl; or write spiders.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/scrapling-official",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/scrapling-official"
+    },
+    {
+      "dir": "sculta",
+      "name": "sculta",
+      "description": "Create, modify, inspect, render, and export watertight 3D polyhedral models in milliseconds using Sculta (a ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D modeling engine). Use whenever a task involves 3D mesh/CAD generation, mechanical parts, gears, enclosures, brackets, threads, lofts, pipes, booleans, .glb/analytic B-Rep .step/.3mf/.stl/.obj/.blend export, 4-view .png studio previews, or dimensioned .svg engineering blueprints.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/sculta",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/sculta"
+    },
+    {
+      "dir": "shadcn",
+      "name": "shadcn",
+      "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for \"shadcn init\", \"create an app with --preset\", or \"switch to --preset\".",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/shadcn",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/shadcn"
+    },
+    {
+      "dir": "ste-zh",
+      "name": "ste-zh",
+      "description": "把含糊、啰嗦、容易被误读的中文技术文本改写成受控中文（一句一动作、主动语态、一词一义、去名词化、去营销形容词与套话），用于工具描述、报错信息、agent 间指令、system prompt、状态汇报、README。含 Strict / 中文-顺 两档与确定性 linter。触发：受控中文、中文去歧义、STE100 中文化、把这段话写清楚、\"让别的 agent 读不错\"。不用于创意、营销、文学文案。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/ste-zh",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/ste-zh"
+    },
+    {
+      "dir": "subagent-driven-development",
+      "name": "subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/subagent-driven-development",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/subagent-driven-development"
+    },
+    {
+      "dir": "systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/systematic-debugging",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/systematic-debugging"
+    },
+    {
+      "dir": "test-driven-development",
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/test-driven-development",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/test-driven-development"
+    },
+    {
+      "dir": "theme-factory",
+      "name": "theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/theme-factory",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/theme-factory"
+    },
+    {
+      "dir": "ui-ux-pro-max",
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/ui-ux-pro-max",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/ui-ux-pro-max"
+    },
+    {
+      "dir": "uipath-exam-env-setup",
+      "name": "uipath-exam-env-setup",
+      "description": "在另一台 Windows 设备复刻本机 UiPath 23.10 考试环境，涵盖安装、账号登录、禁用自动更新、许可与依赖校验、工程迁移、考前自检与回滚。当用户要在机房电脑或新设备配置 UiPath 考试环境时使用，不用于日常流程开发。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/uipath-exam-env-setup",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/uipath-exam-env-setup"
+    },
+    {
+      "dir": "uipath-studio-automation",
+      "name": "uipath-studio-automation",
+      "description": "Automate UiPath Studio on Windows through computer-use plus hand-edited XAML. Use when creating, editing, validating, running, or packaging UiPath workflow projects (RPA 财务机器人作业/考试, UiPath Studio 23.10, VB, Windows target, 含经典 Excel 活动). Do not use for web UI automation outside UiPath.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/uipath-studio-automation",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/uipath-studio-automation"
+    },
+    {
+      "dir": "unbloat",
+      "name": "unbloat",
+      "description": "Lossless byte-exact context folding, single-version whiteboards, branch quarantine, and 5-minute prompt-cache-aware compaction for large logs, diffs, JSON, test output, and MCP payloads (>1k tokens). Preserves 100% reasoning and answer quality. Use when folding bulky command/file output, optimizing prompt cache compaction, or auditing Antigravity/Claude/Codex session bloat.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/unbloat",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/unbloat"
+    },
+    {
+      "dir": "using-git-worktrees",
+      "name": "using-git-worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/using-git-worktrees",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/using-git-worktrees"
+    },
+    {
+      "dir": "using-superpowers",
+      "name": "using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/using-superpowers",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/using-superpowers"
+    },
+    {
+      "dir": "verification-before-completion",
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/verification-before-completion",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/verification-before-completion"
+    },
+    {
+      "dir": "video-recap",
+      "name": "video-recap",
+      "description": "AI video editing and recap with timeline.json v3, local tools and dual-layer QA. 通用剪辑与解说总入口，编排混剪、对白快剪、短解说与跨集长解说，输出成片或剪映草稿，实看闪帧与残镜并返修。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/video-recap",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/video-recap"
+    },
+    {
+      "dir": "video-reference",
+      "name": "video-reference",
+      "description": "Analyze one or more finished reference videos locally to extract hook 3s strips, layout/aspect, craft signals, and soft recap_hints style baselines, distilling reusable REFERENCE_NOTES.md + reference_metrics.json for downstream editing and QA comparison. 按需拆解单条或多条优秀成片：实测前3秒钩子细抽帧、画幅版式、信息密度、删废话节奏与声画起伏，输出脱敏 REFERENCE_NOTES.md 与可供下游消费及对照复盘的 reference_metrics.json 基线。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/video-reference",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/video-reference"
+    },
+    {
+      "dir": "web-artifacts-builder",
+      "name": "web-artifacts-builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/web-artifacts-builder",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/web-artifacts-builder"
+    },
+    {
+      "dir": "webapp-testing",
+      "name": "webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/webapp-testing",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/webapp-testing"
+    },
+    {
+      "dir": "wechat-content-analysis",
+      "name": "wechat-content-analysis",
+      "description": "微信公众号文章数据复盘、发表数据全量拉取与公私域流量诊断专家技能。当用户要求“分析今日/近期公众号数据”、“重新拉一下数据”、“为什么阅读量低/没推荐”、“检查每篇文章发表数据”、“复盘公域推荐流”、“统计所有文章流量渠道”时立即触发本技能，并优先执行本地自动化分析脚本。",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/wechat-content-analysis",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/wechat-content-analysis"
+    },
+    {
+      "dir": "writing-plans",
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/writing-plans",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/writing-plans"
+    },
+    {
+      "dir": "writing-skills",
+      "name": "writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "github_repo": "un314/agent-projects-library",
+      "github_path": "skills/writing-skills",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/writing-skills"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:24:20+08:00",
+  "generatedAt": "2026-12-29T11:06:20+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -2637,6 +2637,124 @@
       "cat": "数据采集与MCP",
       "local": "已就位",
       "storage": "workspace_tool"
+    },
+    {
+      "name": "metric-guard-agent",
+      "dir": "C:\\Users\\dizey\\.agents\\skills\\metric-guard",
+      "upstream": "burgermato/metric-guard-agent",
+      "fork": "",
+      "commit": "b661184",
+      "type": "skill",
+      "skillName": "metric-guard",
+      "desc": "MIT 开源零依赖确定性统计学防误判与异动归因引擎（68★）：双轨同星期 2σ + 稳健 MAD 抗历史基线污染、LMDI-I 三因子无残差分解、非加总指标真期间只读 SQL 审计与 stdio MCP Server；已提纯安装至 ~/.agents/skills/metric-guard 及 agent-skills-vault",
+      "run": "py C:\\Users\\dizey\\.agents\\skills\\metric-guard\\scripts\\mg.py --help",
+      "cat": "数据分析与MCP",
+      "local": "已就位",
+      "storage": "resident"
+    },
+    {
+      "name": "agentsurface-guard",
+      "dir": "D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_audit_lite.py",
+      "upstream": "coldlian86/agentsurface-guard",
+      "fork": "",
+      "commit": "83e2ba8",
+      "type": "python",
+      "desc": "Apache-2.0 零依赖 Agent 控制面静态审计器（0★）：已定向提纯其动态 Markdown 图片外带（ASG_MD_IMG_EXFIL）、沙箱/TLS 绕过旗标（ASG_BYPASS_FLAGS）与 MCP 未锁版动态执行/宽目录挂载/环境明文密钥规则融入 skill_audit_lite.py（22/22 自测通过）",
+      "run": "py D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_audit_lite.py --selftest",
+      "cat": "安全与质量审计",
+      "local": "精华已融合",
+      "storage": "distilled"
+    },
+    {
+      "name": "agent-booster",
+      "dir": null,
+      "upstream": "ZlHou/agent-booster",
+      "fork": null,
+      "commit": "7420ce4",
+      "type": "skill",
+      "desc": "MIT 零依赖只读失败关闭安全评审与自主推进插件（0★，8/8 测试通过）：支持风险分流、秘密脱敏（redact_and_check.py）、假进度空转催办（nudge_continue）、延迟人工批量裁决与 Advisor 持续会话评审",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo ZlHou/agent-booster",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "gyro-roughcut",
+      "dir": null,
+      "upstream": "249859849-droid/gyro-roughcut",
+      "fork": null,
+      "commit": "461060c",
+      "type": "python",
+      "desc": "MIT 相机陀螺仪（索尼 A7S III 等 rtmd）零渲染无 AI 自动粗剪工具（3★）：按画面稳定性筛选切片并直出 DaVinci Resolve 与剪映专业版草稿时间线",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo 249859849-droid/gyro-roughcut",
+      "cat": "自媒体与视频",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "agy-bili",
+      "dir": null,
+      "upstream": "HFZL4444/agy-bili",
+      "fork": null,
+      "commit": "0858cdd",
+      "type": "python",
+      "desc": "MIT 开源 Google Antigravity Bilibili 字幕优先阅读器与 MCP Server（62★）：含扫码续期登录、弹幕高能曲线峰值定位（peaks.py）、Opus 专栏解析与热评雷达（需独立 venv 装 httpx/mcp 等 7 包，与本地 bilibili-audio-transcriber 互补）",
+      "run": "按需拉取（独立 .venv）：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo HFZL4444/agy-bili",
+      "cat": "自媒体与视频",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "3d-cutaway-explainer",
+      "dir": null,
+      "upstream": "cyfcyfff/3d-cutaway-explainer",
+      "fork": null,
+      "commit": "0dab1fb",
+      "type": "skill",
+      "desc": "MIT 9:16 竖屏 3D 剖面科普短视频双阶段工作流（8★）：支持 Three.js / Sculta CAD / Blender 多后端建模、外部配音+SRT 驱动、3D 锚点标注与 Playwright QA 导出",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo cyfcyfff/3d-cutaway-explainer",
+      "cat": "自媒体与视频",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "humanizer",
+      "dir": null,
+      "upstream": "blader/humanizer",
+      "fork": null,
+      "commit": "897c4c2",
+      "type": "skill",
+      "desc": "MIT 开源英文写作去 AI 味规范与 24 类 AI 腔检测技能（85.4k★）：与本地中文 zh_anti_slop.py 互补，适合英文长文/论文润色去痕按需调用",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo blader/humanizer",
+      "cat": "写作与内容",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "genoffice",
+      "dir": null,
+      "upstream": "genspark-ai/genoffice",
+      "fork": null,
+      "commit": "77a0e5f",
+      "type": "node",
+      "desc": "Apache-2.0 跨平台开源 AI Office 套件与 genoffice CLI/Skill（16.1k★）：本地创建编辑 docx/xlsx/pptx/PDF/HTML，作为本地 OfficeCLI+univer 之外的重型备选",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo genspark-ai/genoffice",
+      "cat": "办公自动化",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "anarlog",
+      "dir": null,
+      "upstream": "fastrepl/anarlog",
+      "fork": null,
+      "commit": "8366a1c",
+      "type": "rust",
+      "desc": "MIT 本地优先开源 AI 会议纪要工具（15.2k★，Rust/GPUI）：无 bot 入会、本地 SQLite 存储与 BYOK，适合私密会议纪要按需参考",
+      "run": "按需拉取：powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo fastrepl/anarlog",
+      "cat": "办公自动化",
+      "local": "按需拉取",
+      "storage": "on-demand"
     }
   ]
 }

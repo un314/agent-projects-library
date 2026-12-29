@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:24:20+08:00",
+  "generatedAt": "2026-12-29T11:06:20+08:00",
   "repo": "un314/agent-projects-library",
-  "count": 72,
+  "count": 73,
   "skills": [
     {
       "dir": "acctedu-budget-assistant",
@@ -323,6 +323,14 @@
       "github_repo": "un314/agent-projects-library",
       "github_path": "skills/mcp-builder",
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/mcp-builder"
+    },
+    {
+      "dir": "metric-guard",
+      "name": "metric-guard",
+      "description": "Deterministic statistical guardrails (same-weekday 2sigma + Robust MAD, LMDI-I zero-residual decomposition, non-additive SQL period audit) and read-only MCP/CLI for metric anomaly diagnosis. Use when investigating business, financial, or user metric spikes/drops, running attribution analysis, or auditing CSV/SQLite datasets without LLM math hallucinations. Do not use for general prose writing or UI tasks.",
+      "github_repo": "un314/agent-skills-vault",
+      "github_path": "skills/metric-guard",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-skills-vault -Path skills/metric-guard"
     },
     {
       "dir": "modern-web-guidance",

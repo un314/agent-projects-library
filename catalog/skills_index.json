@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T11:06:20+08:00",
+  "generatedAt": "2026-12-30T17:50:00+08:00",
   "repo": "un314/agent-projects-library",
-  "count": 73,
+  "count": 74,
   "skills": [
     {
       "dir": "acctedu-budget-assistant",
@@ -195,6 +195,14 @@
       "github_repo": "un314/agent-projects-library",
       "github_path": "skills/dispatching-parallel-agents",
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/dispatching-parallel-agents"
+    },
+    {
+      "dir": "evo-value-skill",
+      "name": "evo-value-skill",
+      "description": "Fundamental value investing and ongoing investor-AI collaboration skill (annual report footnotes, per-share cash, valuation, moat, thesis review; A-share/US-share; zero-dep Python stdlib scripts).",
+      "github_repo": "un314/agent-skills-vault",
+      "github_path": "skills/evo-value-skill",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-skills-vault -Path skills/evo-value-skill"
     },
     {
       "dir": "executing-plans",

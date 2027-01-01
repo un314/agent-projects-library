@@ -1,6 +1,6 @@
 # skillspector-static-guard (`skill_audit_lite.py`)
 
-从 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)（`Apache-2.0`）与 [Pyhroff/memsentry](https://github.com/Pyhroff/memsentry)（`MIT`）提纯融合的**零第三方依赖、单文件纯 Python 标准库** Agent Skill & MCP 安全静态预检工具。
+从 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)（`Apache-2.0`）、[Pyhroff/memsentry](https://github.com/Pyhroff/memsentry)（`MIT`）、[openkeep/opentiara](https://github.com/openkeep/opentiara)（`Apache-2.0`）、[M-2000-0/agentvet](https://github.com/M-2000-0/agentvet)（`MIT`）提纯融合，并借鉴 [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit)（`MIT + Commons Clause`，仅限内部非商业参考）威胁模型增强的**零第三方依赖、单文件纯 Python 标准库** Agent Skill & MCP 安全静态预检工具。
 
 ## 覆盖检测维度
 1. **Trojan Source 双向字符隐藏（CVE-2021-42574）**：检测 `\u202a-\u202e`、`\u2066-\u2069`。

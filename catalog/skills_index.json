@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T17:50:00+08:00",
+  "generatedAt": "2027-01-01T11:12:00+08:00",
   "repo": "un314/agent-projects-library",
-  "count": 74,
+  "count": 75,
   "skills": [
     {
       "dir": "acctedu-budget-assistant",
@@ -307,6 +307,14 @@
       "github_repo": "un314/agent-projects-library",
       "github_path": "skills/impeccable",
       "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-projects-library -Path skills/impeccable"
+    },
+    {
+      "dir": "kepu-writing",
+      "name": "kepu-writing",
+      "description": "Chinese popular-science writing skill explaining products, tech, theories, phenomena, or papers to non-experts (evidence-first ledger, 3 depth tiers, instant jargon explanations, analogy limits, 7 hard bans, zero-dep Python prose checker).",
+      "github_repo": "un314/agent-skills-vault",
+      "github_path": "skills/kepu-writing",
+      "fetch_command": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-skill.ps1 -Repo un314/agent-skills-vault -Path skills/kepu-writing"
     },
     {
       "dir": "kingdee-web-autofill",

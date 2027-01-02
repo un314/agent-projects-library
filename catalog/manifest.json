@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T11:12:00+08:00",
+  "generatedAt": "2027-01-02T14:40:00+08:00",
   "root": "D:\\github专用仓库\\plugins",
   "note": "fork 为云端完整备份；本地 clone 失败时重跑 bootstrap.ps1 即可续传，已完成的会跳过。",
   "plugins": [
@@ -3132,6 +3132,59 @@
       "desc": "Apache-2.0 零依赖 Node 20 AI 攻击代理无限蜜网迷宫（1.4k★，NewsHub 与 GitHub Trending 上榜）：动态生成诱饵接口与沙箱路径拖延/记录自动化攻击 Agent",
       "run": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo colombo-77/Trapman",
       "cat": "安全与质量审计",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "skillevaluator-harness-checks",
+      "dir": "D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_lint.py",
+      "upstream": "NVIDIA/SkillEvaluator",
+      "fork": null,
+      "commit": "259cd87",
+      "type": "python",
+      "desc": "Apache-2.0 NVIDIA 官方多层级 Agent 技能与插件评估框架（6,034★）：已定向提纯其跨端 Harness 实证兼容性检查（SKILL.md 大小写/软链检测、YAML Tab 缩进拦截、Claude Code $N 价格字面量冲突、Codex 40KB 截断阈值、$ARGUMENTS 与 disable-model-invocation 策略一致性）融入 skill_lint.py",
+      "run": "py D:\\智能体公司\\08_机房\\工具\\v0.3\\skill_lint.py --skill-dir <skill_dir>",
+      "cat": "安全与质量审计",
+      "local": "精华已融合",
+      "storage": "distilled"
+    },
+    {
+      "name": "jianying-batch-console",
+      "dir": null,
+      "upstream": "nanxiaotang955-cell/jianying-batch-console",
+      "fork": null,
+      "commit": "b1cc3a9",
+      "type": "python",
+      "desc": "MIT Windows 剪映专业版 AI 漫剧/短剧批量导出控制台（1★，13/13 单测通过、审计 PASS score=5）：支持草稿扫描、集数范围核对缺集重集（engine.py --range）、时间线 SHA-256 增量补导 _v2、FFmpeg 解码/音轨/时长校验、SRT 提取与 CSV 交付清单（注：UI 自动导出需剪映前台停留在首页）",
+      "run": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo nanxiaotang955-cell/jianying-batch-console",
+      "cat": "自媒体与视频",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "antigravity-auto-compact",
+      "dir": null,
+      "upstream": "Illllllllli/antigravity-auto-compact",
+      "fork": null,
+      "commit": "79f5836",
+      "type": "app",
+      "desc": "MIT 零依赖纯 C# (.NET 4.x ~220KB 单文件，本机 build.bat 实测编译通过、审计 PASS score=0) Windows 托盘助手：监测 transcript.jsonl 在 200K 前自动免疫中文输入法发送 /compact、Antigravity 双池与 Codex 额度看板、--bridge 按精确 UUID 在 Antigravity 与 Codex Desktop 间双向传话",
+      "run": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo Illllllllli/antigravity-auto-compact",
+      "cat": "AI",
+      "local": "按需拉取",
+      "storage": "on-demand"
+    },
+    {
+      "name": "unslop-dashboard",
+      "dir": null,
+      "upstream": "yasirnoori/unslop-dashboard",
+      "fork": null,
+      "commit": "dfdefd4",
+      "type": "skill",
+      "skillName": "unslop-dashboard",
+      "desc": "MIT 去 AI 味控制台界面重构技能（1,407★，审计 PASS score=0）：含全量数据盘点防篡改契约、Fintrack 极简高对比 CSS Token（unslop.css）与零依赖微图表（charts.js）",
+      "run": "powershell -ExecutionPolicy Bypass -File D:\\github专用仓库\\plugin-vault\\scripts\\fetch-project.ps1 -Repo yasirnoori/unslop-dashboard",
+      "cat": "设计与前端",
       "local": "按需拉取",
       "storage": "on-demand"
     }
